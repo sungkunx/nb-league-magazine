@@ -3,7 +3,6 @@ title: 🏁 Week 6 결과: 영수증에 찍힌 0-10, 그리고 자유투 한 개
 date: 2026-12-01T05:30+09:00
 kind: week-end
 week: 6
-status: review
 summary: Hanseong's Team이 Cho를 10-0으로 눌렀는데 FT%는 .780 대 .778, 자유투 한 개 차이였습니다. Wembanyama 5주 연속 MVP, Baesen 8위에서 3위, 턴오버 한 개로 갈린 5-5까지. 6주차 최종 결과.
 ---
 

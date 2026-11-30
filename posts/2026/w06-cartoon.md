@@ -3,7 +3,6 @@ title: 🎨 Week 6 만평: "영수증"
 date: 2026-12-01T05:40+09:00
 kind: week-cartoon
 week: 6
-status: review
 summary: 44점과 40점으로 다섯 번째 MVP 트로피를 올린 Wembanyama, 자유투 한 개 차이로 찍힌 0-10 영수증, 그리고 24점 10어시스트와 턴오버 9개를 같이 들고 돌아온 Morant. 6주차 만평 세 컷.
 ---
 
