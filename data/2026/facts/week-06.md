@@ -5,7 +5,9 @@
 - 순위 기준: Week 6까지 (무승부는 0.5승)
 
 ## 데이터 점검
-- 이상 없음
+아래 항목이 해결되기 전에는 관련 숫자를 기사에 쓰지 않는다.
+- [total_mismatch] team=CHAN, category=ST, official=31, computed=30
+- [total_mismatch] team=Kharami, category=ST, official=37, computed=38
 
 ## 매치업
 
@@ -88,7 +90,7 @@
 | PTS | 422 | 445 | hyun's Team |
 | REB | 221 | 192 | CHAN |
 | AST | 86 | 97 | hyun's Team |
-| ST | 30 | 34 | hyun's Team |
+| ST | 31 | 34 | hyun's Team |
 | BLK | 19 | 26 | hyun's Team |
 | TO | 54 | 53 | hyun's Team |
 | DD | 6 | 3 | CHAN |
@@ -102,7 +104,7 @@
 | PTS | 484 | 564 | Jaehun's Matchless Team |
 | REB | 222 | 192 | Kharami |
 | AST | 134 | 86 | Kharami |
-| ST | 38 | 33 | Kharami |
+| ST | 37 | 33 | Kharami |
 | BLK | 18 | 31 | Jaehun's Matchless Team |
 | TO | 72 | 67 | Jaehun's Matchless Team |
 | DD | 6 | 7 | Jaehun's Matchless Team |
@@ -323,7 +325,7 @@
 | Norman Powell | CHI | 0 |  | 0/0 |  | 0/0 |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Kevin Porter Jr. | MIL | 0 |  | 0/0 |  | 0/0 |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-### T11 CHAN — 영입 주 4/4, 시즌 22/100
+### T11 CHAN — 영입 주 5/4, 시즌 23/100
 | 선수 | NBA | G | 점수 | FGM/A | FG% | FTM/A | FT% | 3PTM | PTS | REB | AST | ST | BLK | TO | DD |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Amen Thompson | HOU | 3 | 2.76 | 24/37 | 0.649 | 9/16 | 0.562 | 1 | 58 | 19 | 14 | 1 | 3 | 2 | 1 |
@@ -390,7 +392,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Jusuf Nurkić | UTA | 1 | 2/4 | 0.5 | 0/0 |  | 1 | 5 | 6 | 11 | 1 | 0 | 2 | 0 |
 
-### T14 Jaehun's Matchless Team — 영입 주 2/4, 시즌 18/100
+### T14 Jaehun's Matchless Team — 영입 주 3/4, 시즌 19/100
 | 선수 | NBA | G | 점수 | FGM/A | FG% | FTM/A | FT% | 3PTM | PTS | REB | AST | ST | BLK | TO | DD |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Victor Wembanyama | SAS | 3 | 15.48 | 40/78 | 0.513 | 23/33 | 0.697 | 6 | 109 | 42 | 8 | 7 | 11 | 6 | 3 |
@@ -483,6 +485,9 @@
 - X32 2026-11-29 23:32 · add/drop · Tari Eason (add: FA → Hewon the game); Kris Dunn (drop: Hewon the game → Waivers)
 - X33 2026-11-29 23:33 · add/drop · Precious Achiuwa (add: FA → Team Scott); Allen Graves (drop: Team Scott → Waivers)
 - X34 2026-11-29 23:36 · add · Kelly Oubre Jr. (add: FA → SEOB's ME7O team)
+- X35 2026-11-30 03:09 · add · Scoot Henderson (add: FA → Jaehun's Matchless Team)
+- X36 2026-11-30 14:45 · drop · Charles Bassey (drop: CHAN → Waivers)
+- X37 2026-11-30 14:49 · add · CJ McCollum (add: FA → CHAN)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
 - 스냅샷이 있는 날: 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29
@@ -514,7 +519,7 @@
 - H8 Team Scott 매치업 4연승
 - H9 Hewon the game 주간 영입 한도 소진 (4회)
 - H10 Team Scott 주간 영입 한도 소진 (4회)
-- H11 CHAN 주간 영입 한도 소진 (4회)
+- H11 CHAN 주간 영입 한도 소진 (5회)
 - H12 ALTMAN_CH 주간 영입 한도 소진 (4회)
 
 ## 다음 주 대진

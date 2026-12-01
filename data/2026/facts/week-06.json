@@ -62,7 +62,22 @@
    "lower_is_better": false
   }
  ],
- "checks": [],
+ "checks": [
+  {
+   "type": "total_mismatch",
+   "team": "CHAN",
+   "category": "ST",
+   "official": "31",
+   "computed": "30"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Kharami",
+   "category": "ST",
+   "official": "37",
+   "computed": "38"
+  }
+ ],
  "matchups": [
   {
    "id": "M1",
@@ -651,7 +666,7 @@
     {
      "name": "ST",
      "values": [
-      "30",
+      "31",
       "34"
      ],
      "winner": "hyun's Team"
@@ -754,7 +769,7 @@
     {
      "name": "ST",
      "values": [
-      "38",
+      "37",
       "33"
      ],
      "winner": "Kharami"
@@ -3600,9 +3615,9 @@
    "team_id": 10,
    "manager": null,
    "adds": {
-    "week": 4,
+    "week": 5,
     "week_limit": 4,
-    "season": 22,
+    "season": 23,
     "season_limit": 100
    },
    "players": [
@@ -4504,9 +4519,9 @@
    "team_id": 15,
    "manager": null,
    "adds": {
-    "week": 2,
+    "week": 3,
     "week_limit": 4,
-    "season": 18,
+    "season": 19,
     "season_limit": 100
    },
    "players": [
@@ -6161,6 +6176,45 @@
      "to": "SEOB's ME7O team"
     }
    ]
+  },
+  {
+   "id": "X35",
+   "time_kst": "2026-11-30 03:09",
+   "type": "add",
+   "moves": [
+    {
+     "player": "Scoot Henderson",
+     "action": "add",
+     "from": "FA",
+     "to": "Jaehun's Matchless Team"
+    }
+   ]
+  },
+  {
+   "id": "X36",
+   "time_kst": "2026-11-30 14:45",
+   "type": "drop",
+   "moves": [
+    {
+     "player": "Charles Bassey",
+     "action": "drop",
+     "from": "CHAN",
+     "to": "Waivers"
+    }
+   ]
+  },
+  {
+   "id": "X37",
+   "time_kst": "2026-11-30 14:49",
+   "type": "add",
+   "moves": [
+    {
+     "player": "CJ McCollum",
+     "action": "add",
+     "from": "FA",
+     "to": "CHAN"
+    }
+   ]
   }
  ],
  "lineup_changes": [
@@ -6438,7 +6492,7 @@
    "id": "H11",
    "type": "adds_limit",
    "team": "CHAN",
-   "adds": 4
+   "adds": 5
   },
   {
    "id": "H12",
