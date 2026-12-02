@@ -11,7 +11,8 @@
   "standings_through_week": 6,
   "lvp_min_games": 2,
   "lineup_snapshot_days": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ]
  },
  "categories": [
