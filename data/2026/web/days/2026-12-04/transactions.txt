@@ -1,0 +1,97 @@
+#nbl-transactions v2 base=/nba/80126 pages=2
+X|0.0|Dec 4, 4:17 am|13|5660|Dejounte Murray|PHX - PG,SG|Waiver
+X|0.0|Dec 4, 4:17 am|13|6791|Dominick Barlow|PHI - PF,C|To Waivers
+X|0.1|Dec 3, 11:09 pm|13|6791|Dominick Barlow|PHI - PF,C|Free Agent
+X|0.1|Dec 3, 11:09 pm|13|10312|Pelle Larsson|MIA - SG,SF|To Waivers
+X|0.2|Dec 3, 2:17 am|13|10312|Pelle Larsson|MIA - SG,SF|Free Agent
+X|0.2|Dec 3, 2:17 am|13|6516|Jalen Suggs|ORL - PG,SG|To Waivers
+X|0.3|Dec 3, 1:59 am|10|5754|Alex Caruso|OKC - SG,SF|Free Agent
+X|0.3|Dec 3, 1:59 am|10|10092|Jaime Jaquez Jr.|MIL - SG,SF,PF|To Waivers
+X|0.4|Dec 2, 9:51 pm|15|6433|Tre Jones|CHI - PG,SG|Free Agent
+X|0.4|Dec 2, 9:51 pm|15|10296|Zaccharie Risacher|DAL - SF,PF|To Waivers
+X|0.5|Dec 2, 9:21 pm|16|4892|Klay Thompson|MIA - SG,SF|Free Agent
+X|0.5|Dec 2, 9:21 pm|16|6166|De'Andre Hunter|SAC - SF,PF|To Waivers
+X|0.6|Dec 2, 4:30 am|3|10122|Brice Sensabaugh|UTA - SG,SF,PF|Free Agent
+X|0.6|Dec 2, 4:30 am|3|6412|Precious Achiuwa|SAC - PF,C|To Waivers
+X|0.7|Dec 2, 4:27 am|6|6595|Charles Bassey|GSW - C|Waiver
+X|0.7|Dec 2, 4:27 am|6|6450|Paul Reed|DET - PF,C|To Waivers
+X|0.8|Dec 2, 3:53 am|9|10496|Maxime Raynaud|SAC - C|Free Agent
+X|0.8|Dec 2, 3:53 am|9|5660|Dejounte Murray|PHX - PG,SG|To Waivers
+X|0.9|Dec 1, 12:05 am|2|6701|Ousmane Dieng|MIL - SF,PF|Free Agent
+X|0.9|Dec 1, 12:05 am|2|6216|Jordan Poole|NOP - PG,SG|To Waivers
+X|0.10|Nov 30, 5:07 pm|10|10447|Khaman Maluach|PHX - C|Free Agent
+X|0.10|Nov 30, 5:07 pm|10|6616|Jordan Goodwin|PHX - PG,SG|To Waivers
+X|0.11|Nov 30, 2:49 pm|10|5161|CJ McCollum|ATL - PG,SG|Free Agent
+X|0.12|Nov 30, 2:45 pm|10|6595|Charles Bassey|GSW - C|To Waivers
+X|0.13|Nov 30, 3:09 am|15|10048|Scoot Henderson|POR - PG|Free Agent
+X|0.14|Nov 29, 11:36 pm|12|5475|Kelly Oubre Jr.|IND - SF,PF|Free Agent
+X|0.15|Nov 29, 11:33 pm|3|6412|Precious Achiuwa|SAC - PF,C|Free Agent
+X|0.15|Nov 29, 11:33 pm|3|10570|Allen Graves|TOR - PF|To Waivers
+X|0.16|Nov 29, 11:32 pm|5|6707|Tari Eason|HOU - SG,SF,PF|Free Agent
+X|0.16|Nov 29, 11:32 pm|5|5636|Kris Dunn|LAC - PG,SG|To Waivers
+X|0.17|Nov 29, 5:14 pm|15|10296|Zaccharie Risacher|DAL - SF,PF|Free Agent
+X|0.17|Nov 29, 5:14 pm|15|4892|Klay Thompson|MIA - SG,SF|To Waivers
+X|0.18|Nov 29, 4:16 am|16|10289|Yves Missi|NOP - C|Waiver
+X|0.18|Nov 29, 4:16 am|16|10456|Danny Wolf|BKN - PF,C|To Waivers
+X|0.19|Nov 29, 1:16 am|3|10570|Allen Graves|TOR - PF|Free Agent
+X|0.19|Nov 29, 1:16 am|3|10121|Noah Clowney|BKN - PF,C|To Waivers
+X|0.20|Nov 28, 11:57 pm|10|6616|Jordan Goodwin|PHX - PG,SG|Free Agent
+X|0.20|Nov 28, 11:57 pm|10|6076|Kenrich Williams|OKC - PF,C|To Waivers
+X|0.21|Nov 28, 11:36 pm|5|5636|Kris Dunn|LAC - PG,SG|Free Agent
+X|0.21|Nov 28, 11:36 pm|5|5754|Alex Caruso|OKC - SG,SF|To Waivers
+X|0.22|Nov 28, 11:10 pm|15|6170|Jaxson Hayes|UTA - C|Free Agent
+X|0.22|Nov 28, 11:10 pm|15|10276|Jared McCain|OKC - PG,SG|To Waivers
+X|0.23|Nov 28, 7:50 pm|13|6516|Jalen Suggs|ORL - PG,SG|Free Agent
+X|0.23|Nov 28, 7:50 pm|13|6791|Dominick Barlow|PHI - PF,C|To Waivers
+X|0.24|Nov 28, 6:56 pm|2|6216|Jordan Poole|NOP - PG,SG|Free Agent
+X|0.24|Nov 28, 6:56 pm|2|6017|Mo Bamba|UTA - C|To Waivers
+X|1.0|Nov 28, 12:54 am|13|6791|Dominick Barlow|PHI - PF,C|Free Agent
+X|1.0|Nov 28, 12:54 am|13|10289|Yves Missi|NOP - C|To Waivers
+X|1.1|Nov 28, 12:45 am|3|10121|Noah Clowney|BKN - PF,C|Free Agent
+X|1.1|Nov 28, 12:45 am|3|6275|Caleb Martin|DAL - SF,PF|To Waivers
+X|1.2|Nov 28, 12:00 am|5|5754|Alex Caruso|OKC - SG,SF|Free Agent
+X|1.2|Nov 28, 12:00 am|5|6030|Kevin Huerter|DET - SG,SF|To Waivers
+X|1.3|Nov 27, 10:38 pm|16|6720|Peyton Watson|CLE - SF,PF|Free Agent
+X|1.3|Nov 27, 10:38 pm|16|10447|Khaman Maluach|PHX - C|To Waivers
+X|1.4|Nov 27, 8:24 pm|11|6032|Grayson Allen|CHA - SG,SF|Free Agent
+X|1.4|Nov 27, 8:24 pm|11|10312|Pelle Larsson|MIA - SG,SF|To Waivers
+X|1.5|Nov 27, 5:32 pm|15|5747|Derrick Jones Jr.|LAC - SF,PF|To Waivers
+X|1.6|Nov 27, 4:40 am|10|6076|Kenrich Williams|OKC - PF,C|Free Agent
+X|1.6|Nov 27, 4:40 am|10|5475|Kelly Oubre Jr.|IND - SF,PF|To Waivers
+X|1.7|Nov 27, 1:55 am|5|6030|Kevin Huerter|DET - SG,SF|Free Agent
+X|1.7|Nov 27, 1:55 am|5|10441|Yanic Konan Niederhäuser|LAC - C|To Waivers
+X|1.8|Nov 27, 1:48 am|2|10315|Kyle Filipowski|UTA - PF,C|Free Agent
+X|1.8|Nov 27, 1:48 am|2|5350|Jerami Grant|MEM - SF,PF|To Waivers
+X|1.9|Nov 25, 10:10 pm|11|6568|Bones Hyland|MIN - PG,SG|Free Agent
+X|1.9|Nov 25, 10:10 pm|11|6720|Peyton Watson|CLE - SF,PF|To Waivers
+X|1.10|Nov 25, 8:27 pm|8|6567|Quentin Grimes|LAL - SG,SF|Free Agent
+X|1.10|Nov 25, 8:27 pm|8|10296|Zaccharie Risacher|DAL - SF,PF|To Waivers
+X|1.11|Nov 25, 7:59 pm|14|6218|Kevin Porter Jr.|ORL - PG,SG|Free Agent
+X|1.11|Nov 25, 7:59 pm|14|5015|Andre Drummond|NYK - C|To Waivers
+X|1.12|Nov 25, 4:22 am|10|6734|Ryan Rollins|MIL - PG,SG|Free Agent
+X|1.12|Nov 25, 4:22 am|10|6076|Kenrich Williams|OKC - PF,C|To Waivers
+X|1.13|Nov 25, 3:56 am|9|6057|De'Anthony Melton|GSW - PG,SG|Free Agent
+X|1.13|Nov 25, 3:56 am|9|6619|Sam Hauser|BOS - SF,PF|To Waivers
+X|1.14|Nov 24, 11:32 pm|11|10312|Pelle Larsson|MIA - SG,SF|Free Agent
+X|1.14|Nov 24, 11:32 pm|11|6030|Kevin Huerter|DET - SG,SF|To Waivers
+X|1.15|Nov 24, 8:59 pm|14|5015|Andre Drummond|NYK - C|Free Agent
+X|1.15|Nov 24, 8:59 pm|14|6516|Jalen Suggs|ORL - PG,SG|To Waivers
+X|1.16|Nov 24, 7:54 pm|16|10456|Danny Wolf|BKN - PF,C|Free Agent
+X|1.16|Nov 24, 7:54 pm|16|10452|Kasparas Jakučionis|MIL - PG,SG|To Waivers
+X|1.17|Nov 24, 4:22 am|10|6595|Charles Bassey|GSW - C|Free Agent
+X|1.17|Nov 24, 4:22 am|10|6433|Tre Jones|CHI - PG,SG|To Waivers
+X|1.18|Nov 24, 1:34 am|3|6275|Caleb Martin|DAL - SF,PF|Free Agent
+X|1.18|Nov 24, 1:34 am|3|6567|Quentin Grimes|LAL - SG,SF|To Waivers
+X|1.19|Nov 24, 1:28 am|2|6441|Isaiah Joe|DET - SG,SF|Free Agent
+X|1.19|Nov 24, 1:28 am|2|10445|Egor Dëmin|BKN - PG,SG|To Waivers
+X|1.20|Nov 24, 1:26 am|16|10447|Khaman Maluach|PHX - C|Free Agent
+X|1.20|Nov 24, 1:26 am|16|10122|Brice Sensabaugh|UTA - SG,SF,PF|To Waivers
+X|1.21|Nov 24, 12:52 am|4|6754|Julian Champagnie|SAS - SF,PF|Free Agent
+X|1.21|Nov 24, 12:52 am|4|6734|Ryan Rollins|MIL - PG,SG|To Waivers
+X|1.22|Nov 23, 9:46 pm|9|10588|Mikel Brown Jr.|BKN - PG|Free Agent
+X|1.22|Nov 23, 9:46 pm|9|10585|Keaton Wagler|LAC - SG|To Waivers
+X|1.23|Nov 23, 11:52 am|9|6619|Sam Hauser|BOS - SF,PF|Free Agent
+X|1.23|Nov 23, 11:52 am|9|6397|Isaac Okoro|CHI - SG,SF|To Waivers
+X|1.24|Nov 23, 4:25 am|15|5747|Derrick Jones Jr.|LAC - SF,PF|Waiver
+X|1.24|Nov 23, 4:25 am|15|6047|Mitchell Robinson|BOS - C|To Waivers
+#crc=41fc1a92 lines=96
