@@ -418,7 +418,7 @@
 - X11 2026-12-04 04:17 · add/drop · Dejounte Murray (add: Waivers → hyun's Team); Dominick Barlow (drop: hyun's Team → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
-- 스냅샷이 있는 날: 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05
+- 스냅샷이 있는 날: 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06
 - C1 2026-11-30 · CHAN · Charles Bassey: Util → BN (벤치로 내림, 그날 기록 없음)
 - C2 2026-11-30 · CHAN · Ivica Zubac: BN → Util (선발로 올림, 그날 기록 없음)
 - C3 2026-11-30 · Kharami · Josh Giddey: IL → SG (선발로 올림, 그날 기록 없음)
