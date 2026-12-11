@@ -3,7 +3,6 @@ title: 🚚 특집: "NBA 이사철이 열렸다" 이미 떠난 트럭 두 대, �
 date: 2026-12-11T18:20+09:00
 kind: feature
 week: 7
-status: review
 summary: 일주일 사이 뉴올리언스가 트레이드를 두 번 했습니다. Michael Porter Jr.와 Trey Murphy III가 자리를 바꿨고, 다음은 Anthony Davis 차례라는 보도가 나왔어요. 성사된 트레이드 2건과 예상 5건을 판타지 눈으로 평가하고, 우리 리그 16팀이 받을 영향을 정리했습니다.
 ---
 
