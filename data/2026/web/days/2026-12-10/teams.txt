@@ -1,0 +1,209 @@
+#nbl-day v2 base=/nba/80126 date=2026-12-10 teams=16
+C|FGM/A|FTM/A|3PTM|PTS|REB|AST|ST|BLK|TO|DD
+T|1|Baesen|Thu, Dec 10
+P|PG|6580|Ayo Dosunmu|New Player Note MIN - PG,SG|9/18|2/2|1|21|5|2|1|2|2|0
+P|SG|10576|Brayden Burries|Player Note MIL - PG,SG|4/7|4/4|1|13|8|2|1|0|2|0
+P|SF|4244|Kevin Durant|New Player Note HOU - SG,SF,PF|11/20|6/6|5|33|3|8|1|1|1|0
+P|PF|10443|Collin Murray-Boyles|Player Note TOR - PF,C|5/8|4/4|1|15|5|1|0|1|1|0
+P|C|5432|Karl-Anthony Towns|New Player Note NYK - PF,C|8/16|14/15|3|33|10|6|3|2|2|1
+P|Util|6733|Moussa Diabaté|New Player Note CHA - PF,C|6/6|3/4|0|15|9|3|1|0|2|0
+P|Util|10454|VJ Edgecombe|Player Note PHI - PG,SG|2/6|2/2|1|7|3|3|1|1|2|0
+P|Util|6691|Paolo Banchero|OPlayer Note ORL - PF|-
+P|BN|10465|Cedric Coward|Player Note MEM - SG,SF|-
+P|BN|6205|N. Alexander-Walker|Player Note ATL - PG,SG|-
+P|IL|10595|Caleb Wilson|ONew Player Note CHI - PF|-
+S|45/81|35/37|12|137|43|25|8|7|12|1
+T|2|TheMan|Thu, Dec 10
+P|PG|6044|Jalen Brunson|New Player Note NYK - PG|8/21|5/5|1|22|1|5|2|0|1|0
+P|SG|6441|Isaiah Joe|New Player Note DET - SG,SF|4/11|2/2|2|12|5|8|2|0|1|0
+P|SF|6406|Aaron Nesmith|New Player Note IND - SG,SF|4/12|0/0|2|10|6|4|1|1|0|0
+P|PF|6401|Deni Avdija|New Player Note POR - SG,SF,PF|9/20|6/8|3|27|9|4|2|0|11|0
+P|C|10274|Kel'el Ware|Player Note MIL - C|3/12|0/0|3|9|10|1|0|2|1|0
+P|Util|6701|Ousmane Dieng|Player Note MIL - SF,PF|1/4|1/2|1|4|1|1|0|0|1|0
+P|Util|5835|Jarrett Allen|Player Note CLE - C|3/5|1/2|0|7|4|1|0|1|1|0
+P|Util|5843|Josh Hart|New Player Note NYK - SG,SF|5/6|0/0|1|11|2|5|1|0|1|0
+P|BN|5747|Derrick Jones Jr.|Player Note LAC - SF,PF|3/9|0/0|0|6|6|3|1|0|1|0
+P|BN|6512|Cade Cunningham|ONew Player Note DET - PG,SG|-
+S|37/91|15/19|13|102|38|29|8|4|17|0
+T|3|Team Scott|Thu, Dec 10
+P|PG|6167|Darius Garland|New Player Note LAC - PG|9/15|1/2|3|22|1|7|0|0|1|0
+P|SG|10122|Brice Sensabaugh|New Player Note UTA - SG,SF,PF|5/14|0/0|3|13|3|3|0|1|1|0
+P|SF|10280|Terrence Shannon Jr.|New Player Note MIN - SG,SF|3/9|4/4|3|13|0|2|0|0|4|0
+P|PF|5832|John Collins|Player Note DET - PF,C|6/8|2/2|4|18|4|1|3|0|2|0
+P|C|6402|Jalen Smith|New Player Note CHI - PF,C|4/8|3/4|3|14|9|1|0|1|3|0
+P|Util|6712|Walker Kessler|New Player Note LAL - C|4/4|4/12|0|12|12|4|2|1|1|1
+P|Util|5640|Jakob Poeltl|Player Note TOR - C|4/8|2/2|0|10|9|0|2|0|0|0
+P|Util|6165|RJ Barrett|New Player Note TOR - SG,SF,PF|7/13|1/4|2|17|3|3|0|0|1|0
+P|BN|6014|Luka Dončić|OPlayer Note LAL - PG,SG|-
+P|BN|4725|Paul George|Player Note BOS - SF,PF|-
+P|IL|6015|Jaren Jackson Jr.|OPlayer Note UTA - PF,C|-
+S|42/79|17/30|18|119|41|21|7|3|13|1
+T|4|Cho|Thu, Dec 10
+P|PG|4563|James Harden|New Player Note CLE - PG,SG|8/14|2/2|2|20|5|4|2|0|5|0
+P|SG|10115|Brandin Podziemski|New Player Note GSW - PG,SG|9/9|2/4|3|23|7|7|1|0|2|0
+P|SF|10272|Kyshawn George|New Player Note WAS - SG,SF,PF|7/14|0/1|3|17|8|2|3|6|4|0
+P|PF|6253|Naz Reid|New Player Note CHA - PF,C|7/16|4/6|4|22|8|2|0|0|4|0
+P|C|6703|Jalen Duren|OPlayer Note DET - C|-
+P|Util|5836|OG Anunoby|ONew Player Note NYK - SF,PF|-
+P|Util|5840|Kyle Kuzma|Player Note MIL - SF,PF|3/6|3/6|1|10|2|2|0|0|1|0
+P|Util|5858|Dillon Brooks|New Player Note PHX - SF,PF|11/17|6/6|5|33|3|2|0|0|3|0
+P|BN|6754|Julian Champagnie|Player Note SAS - SF,PF|-
+P|BN|10327|Cam Spencer|Player Note MEM - PG,SG|-
+P|IL|6355|Anthony Edwards|ONo new player Notes MIN - PG,SG|-
+S|45/76|17/25|18|125|33|19|6|6|19|0
+T|5|Hewon the game|Thu, Dec 10
+P|PG|6721|Andrew Nembhard|Player Note IND - PG,SG|2/10|0/0|0|4|4|4|1|0|1|0
+P|SG|6751|Collin Gillespie|New Player Note PHX - PG,SG|1/3|0/0|1|3|0|3|1|0|3|0
+P|SF|6562|Jalen Johnson|Player Note ATL - SF,PF|-
+P|PF|6694|Keegan Murray|New Player Note SAC - SF,PF|6/14|1/1|2|15|9|2|2|1|1|0
+P|C|5658|Pascal Siakam|New Player Note IND - PF,C|7/16|2/2|4|20|6|3|1|1|1|0
+P|Util|6571|Day'Ron Sharpe|Player Note BKN - C|1/5|0/0|0|2|13|3|3|1|3|0
+P|Util|6018|Wendell Carter Jr.|Player Note ORL - C|7/11|4/5|0|18|11|0|0|1|2|1
+P|Util|4612|Stephen Curry|Video ForecastPlayer Note GSW - PG|7/15|3/3|6|23|1|6|2|1|5|0
+P|BN|10467|Dylan Harper|QNew Player Note SAS - PG,SG,SF|-
+P|BN|10590|Darryn Peterson|Player Note UTA - PG,SG|2/8|2/2|0|6|5|5|3|0|4|0
+S|31/74|10/11|13|85|44|21|10|5|16|1
+T|6|Team Jaewon|Thu, Dec 10
+P|PG|6551|Davion Mitchell|Player Note MIA - PG|3/8|0/0|1|7|3|5|0|0|2|0
+P|SG|10100|Keyonte George|New Player Note UTA - PG,SG|10/16|2/2|4|26|4|13|2|0|6|1
+P|SF|6021|Mikal Bridges|New Player Note NYK - SF,PF|9/14|1/2|1|20|4|2|1|0|0|0
+P|PF|6411|Saddiq Bey|New Player Note NOP - SF,PF|4/9|0/0|3|11|5|2|4|1|3|0
+P|C|5352|Nikola Jokić|New Player Note DEN - C|6/13|4/4|2|18|4|7|0|1|5|0
+P|Util|6016|Trae Young|New Player Note WAS - PG|8/15|5/6|5|26|5|12|0|2|0|1
+P|Util|6595|Charles Bassey|New Player Note GSW - C|7/11|0/0|0|14|9|0|0|0|3|0
+P|Util|10582|Darius Acuff Jr.|New Player Note SAC - PG|9/27|7/7|4|29|8|7|1|0|4|0
+P|BN|6581|Neemias Queta|Player Note BOS - C|-
+P|BN|10316|Daniss Jenkins|New Player Note DET - PG,SG|8/17|0/0|4|20|1|6|1|0|1|0
+P|IL|4896|Kawhi Leonard|OVideo ForecastNew Player Note TOR - SG,SF,PF|-
+S|56/113|19/21|20|151|42|48|8|4|23|2
+T|7|TEAM G-JAY|Thu, Dec 10
+P|PG|6164|Ja Morant|Player Note POR - PG|4/16|4/5|0|12|3|0|2|0|3|0
+P|SG|5826|Donovan Mitchell|Player Note CLE - PG,SG|9/16|0/0|2|20|5|3|1|0|1|0
+P|SF|10095|Anthony Black|Player Note ORL - PG,SG,SF|2/4|0/0|1|5|4|6|1|0|2|0
+P|PF|10275|Tristan da Silva|Player Note ORL - SF,PF|2/6|0/0|1|5|1|0|1|0|0|0
+P|C|6514|Evan Mobley|Video ForecastNew Player Note CLE - PF,C|1/8|0/0|0|2|6|1|0|1|2|0
+P|Util|5295|Aaron Gordon|Player Note DEN - PF,C|1/3|0/0|0|2|3|5|1|0|1|0
+P|Util|10599|AJ Dybantsa|New Player Note WAS - SF|6/15|4/4|0|16|10|2|0|1|1|1
+P|Util|5294|Joel Embiid|Player Note PHI - C|3/9|8/8|0|14|8|2|1|1|1|0
+P|BN|6403|Devin Vassell|Player Note SAS - SG,SF|-
+P|BN|10290|Stephon Castle|Player Note SAS - PG,SG,SF|-
+P|IL|10592|Cameron Boozer|ONo new player Notes MEM - PF,C|-
+S|28/77|16/17|4|76|40|19|7|3|11|1
+T|8|YoungHun`s Team Bravo|Thu, Dec 10
+P|PG|5012|Damian Lillard|OPlayer Note POR - PG|-
+P|SG|6513|Jalen Green|New Player Note NOP - SG,SF|5/14|0/2|2|12|4|4|1|0|1|0
+P|SF|5601|Brandon Ingram|New Player Note LAC - SG,SF,PF|5/10|6/6|2|18|4|8|0|0|5|0
+P|PF|6163|Zion Williamson|New Player Note NOP - PF,C|10/18|10/11|1|31|5|6|4|1|4|0
+P|C|5642|Domantas Sabonis|New Player Note SAC - PF,C|2/5|1/2|0|5|13|1|0|1|3|0
+P|Util|6515|Scottie Barnes|New Player Note TOR - SF,PF,C|12/25|3/5|0|27|6|11|2|3|2|1
+P|Util|6226|Daniel Gafford|New Player Note DAL - C|9/11|2/3|2|22|9|1|4|4|2|0
+P|Util|6567|Quentin Grimes|New Player Note LAL - SG,SF|7/17|8/11|2|24|2|3|1|0|3|0
+P|BN|5602|Jaylen Brown|OPlayer Note PHI - SG,SF,PF|-
+P|BN|5767|De'Aaron Fox|Player Note SAS - PG|-
+P|IL|4912|Jimmy Butler III|ONew Player Note GSW - SF,PF|-
+S|50/100|30/40|9|139|43|34|12|9|20|1
+T|9|Hanseong's Team|Thu, Dec 10
+P|PG|6169|Coby White|Video ForecastNew Player Note CHA - PG,SG|6/14|5/5|4|21|5|9|1|0|2|0
+P|SG|6057|De'Anthony Melton|ONew Player Note GSW - PG,SG|-
+P|SF|3704|LeBron James|Player Note PHI - SF,PF|5/11|1/2|1|12|8|4|0|0|5|0
+P|PF|6550|Franz Wagner|New Player Note ORL - SF,PF|8/20|5/5|0|21|5|7|1|1|7|0
+P|C|5007|Anthony Davis|Video ForecastNew Player Note WAS - PF,C|7/14|1/1|0|15|14|7|1|5|4|1
+P|Util|10588|Mikel Brown Jr.|New Player Note BKN - PG|10/17|4/5|5|29|1|5|0|0|4|0
+P|Util|6558|Alperen Şengün|Video ForecastNew Player Note HOU - PF,C|8/13|5/7|0|21|10|11|0|0|6|1
+P|Util|6208|Matisse Thybulle|Player Note LAL - SG,SF|3/7|3/3|1|10|5|3|4|0|2|0
+P|BN|10496|Maxime Raynaud|Player Note SAC - C|5/8|1/2|0|11|3|2|1|0|1|0
+P|BN|5292|Andrew Wiggins|Player Note MIA - SG,SF,PF|3/5|4/4|2|12|3|3|1|1|0|0
+P|IL|6395|LaMelo Ball|OPlayer Note MIN - PG|-
+S|47/96|24/28|11|129|48|46|7|6|30|2
+T|10|CHAN|Thu, Dec 10
+P|PG|6404|Tyrese Haliburton|New Player Note IND - PG,SG|5/17|2/2|2|14|2|8|0|1|2|0
+P|SG|10108|Amen Thompson|New Player Note HOU - PG,SG,SF|4/9|4/6|0|12|8|1|2|0|1|0
+P|SF|10462|Ace Bailey|Player Note UTA - SF,PF|6/11|0/0|2|14|2|1|1|1|1|0
+P|PF|10444|Derik Queen|New Player Note NOP - PF,C|7/10|0/0|0|14|5|1|2|1|3|0
+P|C|5663|Ivica Zubac|New Player Note IND - C|6/11|2/2|0|14|12|1|0|0|2|1
+P|Util|10065|Toumani Camara|Player Note POR - SF,PF|6/15|1/2|4|17|4|3|0|3|1|0
+P|Util|5754|Alex Caruso|Player Note OKC - SG,SF|1/5|2/2|1|5|4|2|0|1|2|0
+P|Util|6734|Ryan Rollins|Player Note MIL - PG,SG|2/7|0/0|0|4|1|2|1|0|1|0
+P|BN|10447|Khaman Maluach|Player Note PHX - C|1/7|2/4|0|4|9|0|2|0|1|0
+P|BN|6398|Onyeka Okongwu|Player Note ATL - C|-
+P|IL|5161|CJ McCollum|ONo new player Notes ATL - PG,SG|-
+S|37/85|11/14|9|94|38|19|6|7|13|1
+T|11|Kharami|Thu, Dec 10
+P|PG|10440|Jeremiah Fears|Player Note NOP - PG,SG|1/8|2/2|0|4|2|2|0|0|0|0
+P|SG|6548|Josh Giddey|New Player Note CHI - PG,SG|7/16|1/1|3|18|8|4|1|0|2|0
+P|SF|6032|Grayson Allen|New Player Note CHA - SG,SF|4/8|5/6|2|15|2|3|1|0|1|0
+P|PF|5318|Julius Randle|New Player Note BKN - PF|13/24|5/5|1|32|6|4|3|0|5|0
+P|C|5197|Rudy Gobert|New Player Note MIN - C|3/8|5/9|0|11|13|1|1|1|1|1
+P|Util|5185|Giannis Antetokounmpo|New Player Note MIA - PF,C|8/13|5/8|0|21|4|7|2|2|2|0
+P|Util|6023|Miles Bridges|Player Note PHX - PF|5/12|0/0|1|11|3|2|0|0|0|0
+P|Util|5327|Jusuf Nurkić|Player Note UTA - C|4/5|0/0|0|8|11|6|2|0|6|0
+P|BN|6568|Bones Hyland|New Player Note MIN - PG,SG|6/15|3/4|6|21|3|1|0|0|2|0
+P|BN|5842|Derrick White|Player Note BOS - PG,SG|-
+P|IL|5324|Zach LaVine|OPlayer Note SAC - PG,SG,SF|-
+S|45/94|23/31|7|120|49|29|10|3|17|1
+T|12|SEOB's ME7O team|Thu, Dec 10
+P|PG|6022|Shai Gilgeous-Alexander|New Player Note OKC - PG|8/24|6/6|3|25|9|2|0|1|2|0
+P|SG|6422|Desmond Bane|New Player Note ORL - SG,SF|6/15|2/2|5|19|2|2|0|0|1|0
+P|SF|5475|Kelly Oubre Jr.|New Player Note IND - SF,PF|4/10|4/6|2|14|7|0|2|1|1|0
+P|PF|5827|Bam Adebayo|New Player Note MIA - PF,C|6/8|5/6|3|20|11|6|1|1|0|1
+P|C|5856|Isaiah Hartenstein|Player Note OKC - C|5/8|0/0|0|10|12|2|0|2|2|1
+P|Util|5473|Devin Booker|New Player Note PHX - PG,SG|5/14|8/9|1|19|3|7|1|0|2|0
+P|Util|6417|Immanuel Quickley|New Player Note TOR - PG,SG|5/12|3/3|3|16|7|11|1|0|2|1
+P|Util|4472|Brook Lopez|Player Note LAC - C|2/5|3/4|0|7|2|1|1|1|0|0
+P|BN|6171|Rui Hachimura|New Player Note LAC - SF,PF|5/11|3/4|3|16|11|0|1|0|1|1
+P|BN|10278|Ja'Kobe Walter|New Player Note TOR - PG,SG|1/7|2/2|1|5|3|3|1|0|0|0
+P|IL|10287|Zach Edey|Player Note MEM - C|-
+S|41/96|31/36|17|130|53|31|6|6|10|3
+T|13|hyun's Team|Thu, Dec 10
+P|PG|5660|Dejounte Murray|New Player Note PHX - PG,SG|4/8|3/3|1|12|2|2|2|0|1|0
+P|SG|6711|Christian Braun|Player Note DEN - SG,SF,PF|4/10|1/2|1|10|4|4|1|0|2|0
+P|SF|6549|Jonathan Kuminga|Player Note MIN - SF,PF|2/8|4/6|1|9|4|2|0|1|0|0
+P|PF|6174|P.J. Washington|New Player Note DAL - PF,C|4/6|4/4|3|15|5|0|1|1|2|0
+P|C|6693|Jabari Smith Jr.|New Player Note HOU - PF,C|5/14|2/3|5|17|5|1|0|1|0|0
+P|Util|5638|Jamal Murray|New Player Note DEN - PG|6/15|4/4|1|17|2|7|2|2|1|0
+P|Util|6698|Dyson Daniels|Player Note ATL - SG,SF|-
+P|Util|10285|Donovan Clingan|Player Note POR - C|3/8|0/0|0|6|10|3|0|1|1|0
+P|BN|5765|Jayson Tatum|Player Note BOS - SF,PF|-
+P|BN|6212|Ty Jerome|ONew Player Note MEM - PG,SG|-
+P|IL|10450|Kon Knueppel|ONew Player Note CHA - SG,SF|-
+S|28/69|18/22|12|86|32|19|6|6|7|0
+T|14|IN's WooSSa Team|Thu, Dec 10
+P|PG|5727|Fred VanVleet|Player Note HOU - PG|2/6|2/2|2|8|3|6|0|0|2|0
+P|SG|6175|Tyler Herro|New Player Note MIL - PG,SG|8/16|4/4|5|25|5|7|0|0|5|0
+P|SF|10468|Cooper Flagg|New Player Note DAL - SG,SF,PF|8/15|9/10|0|25|8|10|3|0|5|1
+P|PF|10571|Yaxel Lendeborg|New Player Note GSW - SF,PF|11/13|3/3|0|25|9|8|1|0|3|0
+P|C|10294|Alex Sarr|Player Note WAS - C|3/10|0/0|0|6|5|2|0|4|2|0
+P|Util|10096|Ausar Thompson|New Player Note DET - SG,SF,PF|6/9|0/2|0|12|11|7|1|1|0|1
+P|Util|5506|Norman Powell|Video ForecastNew Player Note CHI - SG,SF|6/13|1/1|1|14|1|2|0|0|2|0
+P|Util|10579|Aday Mara|Player Note OKC - C|4/7|2/4|0|10|12|2|0|0|1|1
+P|BN|10456|Danny Wolf|New Player Note BKN - PF,C|6/11|3/4|6|21|12|5|1|1|1|1
+P|BN|5769|Lauri Markkanen|New Player Note UTA - SF,PF|7/14|7/7|3|24|5|0|0|0|1|0
+P|IL|4622|Jrue Holiday|OPlayer Note POR - PG,SG|-
+S|48/89|21/26|8|125|54|44|5|5|20|3
+T|15|Jaehun's Matchless Team|Thu, Dec 10
+P|PG|6606|Austin Reaves|New Player Note LAL - PG,SG,SF|14/26|6/8|0|34|3|7|4|0|5|0
+P|SG|10304|Ajay Mitchell|New Player Note OKC - PG,SG,SF|9/17|6/6|1|25|3|4|0|0|3|0
+P|SF|6420|Jaden McDaniels|New Player Note MIN - SF|3/11|1/2|0|7|5|7|6|1|4|0
+P|PF|6025|Michael Porter Jr.|New Player Note NOP - SF,PF|9/16|0/0|3|21|13|2|1|1|3|1
+P|C|6170|Jaxson Hayes|New Player Note UTA - C|8/8|3/6|0|19|2|4|0|1|3|0
+P|Util|6433|Tre Jones|New Player Note CHI - PG,SG|6/10|4/6|1|17|3|1|1|0|1|0
+P|Util|10104|Brandon Miller|New Player Note CHA - SF,PF|4/13|0/2|3|11|5|3|0|1|3|0
+P|Util|10048|Scoot Henderson|Player Note POR - PG|3/10|2/2|1|9|3|3|1|0|1|0
+P|BN|6173|Cameron Johnson|Player Note DEN - SF,PF|5/11|0/0|3|13|1|0|0|0|2|0
+P|BN|10094|Victor Wembanyama|QNew Player Note SAS - C|-
+P|IL|5471|Myles Turner|ONo new player Notes MIL - C|-
+S|56/111|22/32|9|143|37|31|13|4|23|1
+T|16|ALTMAN_CH|Thu, Dec 10
+P|PG|10333|Jamal Shead|Player Note TOR - PG|4/6|1/2|1|10|2|4|0|0|1|0
+P|SG|6559|Trey Murphy III|New Player Note BKN - SG,SF|7/14|3/4|5|22|5|2|1|0|1|0
+P|SF|6720|Peyton Watson|Player Note CLE - SF,PF|1/9|0/0|0|2|4|1|1|0|1|0
+P|PF|10265|Matas Buzelis|Player Note CHI - SF,PF|4/8|0/0|2|10|2|5|0|2|1|0
+P|C|6219|Nic Claxton|Player Note CHI - C|1/2|3/4|0|5|6|2|0|1|1|0
+P|Util|4840|Kyrie Irving|New Player Note DAL - PG,SG|6/16|6/7|0|18|4|6|0|1|0|0
+P|Util|6413|Tyrese Maxey|New Player Note PHI - PG|6/15|7/8|0|19|4|4|0|2|3|0
+P|Util|10092|Jaime Jaquez Jr.|New Player Note MIL - SG,SF,PF|7/10|4/6|2|20|7|5|1|0|2|0
+P|BN|6418|Payton Pritchard|Player Note BOS - PG|-
+P|BN|6597|Aaron Wiggins|Player Note ATL - SG,SF|-
+P|IL|6692|Chet Holmgren|ONo new player Notes OKC - PF,C|-
+S|36/80|24/31|10|106|34|29|3|6|10|0
+#crc=4c564f74 lines=208
