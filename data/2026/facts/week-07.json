@@ -5,10 +5,10 @@
   "week": 7,
   "week_start": "2026-11-30",
   "week_end": "2026-12-13",
-  "through": "2026-12-12",
-  "complete": false,
+  "through": "2026-12-13",
+  "complete": true,
   "is_playoffs": false,
-  "standings_through_week": 6,
+  "standings_through_week": 7,
   "lvp_min_games": 3,
   "lineup_snapshot_days": [
    "2026-11-30",
@@ -74,204 +74,204 @@
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "FG%",
-   "official": "227/505",
-   "computed": "236/529"
+   "official": "237/530",
+   "computed": "246/554"
   },
   {
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "FT%",
-   "official": "105/131",
-   "computed": "109/138"
+   "official": "111/142",
+   "computed": "115/149"
   },
   {
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "3PTM",
-   "official": "76",
-   "computed": "82"
+   "official": "79",
+   "computed": "85"
   },
   {
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "PTS",
-   "official": "635",
-   "computed": "663"
+   "official": "664",
+   "computed": "692"
   },
   {
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "REB",
-   "official": "229",
-   "computed": "240"
+   "official": "240",
+   "computed": "251"
   },
   {
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "AST",
-   "official": "155",
-   "computed": "163"
+   "official": "162",
+   "computed": "170"
   },
   {
    "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "TO",
-   "official": "73",
-   "computed": "75"
+   "official": "79",
+   "computed": "81"
   },
   {
    "type": "total_mismatch",
    "team": "Team Jaewon",
    "category": "FG%",
-   "official": "275/571",
-   "computed": "278/580"
+   "official": "293/610",
+   "computed": "296/619"
   },
   {
    "type": "total_mismatch",
    "team": "Team Jaewon",
    "category": "FT%",
-   "official": "120/142",
-   "computed": "120/144"
+   "official": "137/160",
+   "computed": "137/162"
   },
   {
    "type": "total_mismatch",
    "team": "Team Jaewon",
    "category": "3PTM",
-   "official": "82",
+   "official": "95",
+   "computed": "96"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Team Jaewon",
+   "category": "PTS",
+   "official": "818",
+   "computed": "825"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Team Jaewon",
+   "category": "REB",
+   "official": "219",
+   "computed": "224"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Team Jaewon",
+   "category": "AST",
+   "official": "252",
+   "computed": "255"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Team Jaewon",
+   "category": "TO",
+   "official": "108",
+   "computed": "109"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Kharami",
+   "category": "FG%",
+   "official": "265/547",
+   "computed": "270/560"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Kharami",
+   "category": "FT%",
+   "official": "128/180",
+   "computed": "133/185"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Kharami",
+   "category": "3PTM",
+   "official": "79",
    "computed": "83"
   },
   {
    "type": "total_mismatch",
-   "team": "Team Jaewon",
-   "category": "PTS",
-   "official": "752",
-   "computed": "759"
-  },
-  {
-   "type": "total_mismatch",
-   "team": "Team Jaewon",
-   "category": "REB",
-   "official": "209",
-   "computed": "214"
-  },
-  {
-   "type": "total_mismatch",
-   "team": "Team Jaewon",
-   "category": "AST",
-   "official": "241",
-   "computed": "244"
-  },
-  {
-   "type": "total_mismatch",
-   "team": "Team Jaewon",
-   "category": "TO",
-   "official": "103",
-   "computed": "104"
-  },
-  {
-   "type": "total_mismatch",
-   "team": "Kharami",
-   "category": "FG%",
-   "official": "243/498",
-   "computed": "248/511"
-  },
-  {
-   "type": "total_mismatch",
-   "team": "Kharami",
-   "category": "FT%",
-   "official": "111/161",
-   "computed": "116/166"
-  },
-  {
-   "type": "total_mismatch",
-   "team": "Kharami",
-   "category": "3PTM",
-   "official": "71",
-   "computed": "75"
-  },
-  {
-   "type": "total_mismatch",
    "team": "Kharami",
    "category": "PTS",
-   "official": "668",
-   "computed": "687"
+   "official": "737",
+   "computed": "756"
   },
   {
    "type": "total_mismatch",
    "team": "Kharami",
    "category": "REB",
-   "official": "260",
-   "computed": "264"
+   "official": "276",
+   "computed": "280"
   },
   {
    "type": "total_mismatch",
    "team": "Kharami",
    "category": "AST",
-   "official": "198",
-   "computed": "200"
+   "official": "221",
+   "computed": "223"
   },
   {
    "type": "total_mismatch",
    "team": "Kharami",
    "category": "ST",
-   "official": "45",
-   "computed": "46"
+   "official": "46",
+   "computed": "47"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "FG%",
-   "official": "221/523",
-   "computed": "224/536"
+   "official": "237/553",
+   "computed": "240/566"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "3PTM",
-   "official": "64",
-   "computed": "65"
+   "official": "69",
+   "computed": "70"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "PTS",
-   "official": "643",
-   "computed": "650"
+   "official": "688",
+   "computed": "695"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "REB",
-   "official": "160",
-   "computed": "161"
+   "official": "177",
+   "computed": "178"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "AST",
-   "official": "129",
-   "computed": "131"
+   "official": "134",
+   "computed": "136"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "ST",
-   "official": "41",
-   "computed": "42"
+   "official": "42",
+   "computed": "43"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "BLK",
-   "official": "24",
-   "computed": "25"
+   "official": "27",
+   "computed": "28"
   },
   {
    "type": "total_mismatch",
    "team": "ALTMAN_CH",
    "category": "TO",
-   "official": "63",
-   "computed": "64"
+   "official": "70",
+   "computed": "71"
   }
  ],
  "matchups": [
@@ -282,89 +282,89 @@
     "Baesen"
    ],
    "score": [
-    "3-6-1",
-    "6-3-1"
+    "3-7-0",
+    "7-3-0"
    ],
    "winner": "Baesen",
-   "status": "midevent",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".487",
-      ".469"
+      ".481",
+      ".471"
      ],
      "made_attempted": [
-      "245/503",
-      "224/478"
+      "248/516",
+      "234/497"
      ],
      "winner": "Cho"
     },
     {
      "name": "FT%",
      "values": [
-      ".798",
-      ".871"
+      ".794",
+      ".863"
      ],
      "made_attempted": [
-      "99/124",
-      "121/139"
+      "100/126",
+      "126/146"
      ],
      "winner": "Baesen"
     },
     {
      "name": "3PTM",
      "values": [
-      "111",
-      "64"
+      "112",
+      "65"
      ],
      "winner": "Cho"
     },
     {
      "name": "PTS",
      "values": [
-      "700",
-      "633"
+      "708",
+      "659"
      ],
      "winner": "Cho"
     },
     {
      "name": "REB",
      "values": [
-      "216",
-      "245"
+      "224",
+      "248"
      ],
      "winner": "Baesen"
     },
     {
      "name": "AST",
      "values": [
-      "144",
-      "144"
+      "145",
+      "150"
      ],
-     "winner": "tie"
+     "winner": "Baesen"
     },
     {
      "name": "ST",
      "values": [
-      "39",
-      "43"
+      "40",
+      "44"
      ],
      "winner": "Baesen"
     },
     {
      "name": "BLK",
      "values": [
-      "23",
-      "26"
+      "24",
+      "27"
      ],
      "winner": "Baesen"
     },
     {
      "name": "TO",
      "values": [
-      "88",
-      "76"
+      "90",
+      "77"
      ],
      "winner": "Baesen"
     },
@@ -385,89 +385,89 @@
     "TEAM G-JAY"
    ],
    "score": [
-    "2-7-1",
-    "7-2-1"
+    "2-8-0",
+    "8-2-0"
    ],
    "winner": "TEAM G-JAY",
-   "status": "midevent",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
       ".451",
-      ".450"
+      ".447"
      ],
      "made_attempted": [
-      "202/448",
-      "227/505"
+      "218/483",
+      "237/530"
      ],
      "winner": "TheMan"
     },
     {
      "name": "FT%",
      "values": [
-      ".698",
-      ".802"
+      ".707",
+      ".782"
      ],
      "made_attempted": [
-      "88/126",
-      "105/131"
+      "99/140",
+      "111/142"
      ],
      "winner": "TEAM G-JAY"
     },
     {
      "name": "3PTM",
      "values": [
-      "65",
-      "76"
+      "76",
+      "79"
      ],
      "winner": "TEAM G-JAY"
     },
     {
      "name": "PTS",
      "values": [
-      "557",
-      "635"
+      "611",
+      "664"
      ],
      "winner": "TEAM G-JAY"
     },
     {
      "name": "REB",
      "values": [
-      "223",
-      "229"
+      "234",
+      "240"
      ],
      "winner": "TEAM G-JAY"
     },
     {
      "name": "AST",
      "values": [
-      "150",
-      "155"
+      "160",
+      "162"
      ],
      "winner": "TEAM G-JAY"
     },
     {
      "name": "ST",
      "values": [
-      "44",
-      "44"
+      "45",
+      "49"
      ],
-     "winner": "tie"
+     "winner": "TEAM G-JAY"
     },
     {
      "name": "BLK",
      "values": [
-      "20",
-      "30"
+      "21",
+      "31"
      ],
      "winner": "TEAM G-JAY"
     },
     {
      "name": "TO",
      "values": [
-      "69",
-      "73"
+      "73",
+      "79"
      ],
      "winner": "TheMan"
     },
@@ -488,97 +488,97 @@
     "Hanseong's Team"
    ],
    "score": [
-    "3-6-1",
-    "6-3-1"
+    "4-5-1",
+    "5-4-1"
    ],
    "winner": "Hanseong's Team",
-   "status": "midevent",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".491",
-      ".491"
+      ".490",
+      ".486"
      ],
      "made_attempted": [
-      "221/450",
-      "244/497"
+      "259/529",
+      "269/554"
      ],
      "winner": "Team Scott"
     },
     {
      "name": "FT%",
      "values": [
-      ".715",
-      ".822"
+      ".708",
+      ".830"
      ],
      "made_attempted": [
-      "103/144",
-      "111/135"
+      "114/161",
+      "122/147"
      ],
      "winner": "Hanseong's Team"
     },
     {
      "name": "3PTM",
      "values": [
-      "76",
-      "62"
+      "84",
+      "71"
      ],
      "winner": "Team Scott"
     },
     {
      "name": "PTS",
      "values": [
-      "621",
-      "661"
+      "716",
+      "731"
      ],
      "winner": "Hanseong's Team"
     },
     {
      "name": "REB",
      "values": [
-      "201",
-      "206"
+      "241",
+      "228"
      ],
-     "winner": "Hanseong's Team"
+     "winner": "Team Scott"
     },
     {
      "name": "AST",
      "values": [
-      "124",
-      "170"
+      "144",
+      "194"
      ],
      "winner": "Hanseong's Team"
     },
     {
      "name": "ST",
      "values": [
-      "35",
-      "42"
+      "42",
+      "44"
      ],
      "winner": "Hanseong's Team"
     },
     {
      "name": "BLK",
      "values": [
-      "19",
-      "29"
+      "23",
+      "31"
      ],
      "winner": "Hanseong's Team"
     },
     {
      "name": "TO",
      "values": [
-      "84",
-      "91"
+      "99",
+      "104"
      ],
      "winner": "Team Scott"
     },
     {
      "name": "DD",
      "values": [
-      "9",
-      "9"
+      "10",
+      "10"
      ],
      "winner": "tie"
     }
@@ -591,80 +591,80 @@
     "hyun's Team"
    ],
    "score": [
-    "4-6-0",
-    "6-4-0"
+    "6-4-0",
+    "4-6-0"
    ],
-   "winner": "hyun's Team",
-   "status": "midevent",
+   "winner": "Hewon the game",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".518",
-      ".476"
+      ".512",
+      ".470"
      ],
      "made_attempted": [
-      "243/469",
-      "240/504"
+      "265/518",
+      "253/538"
      ],
      "winner": "Hewon the game"
     },
     {
      "name": "FT%",
      "values": [
-      ".798",
-      ".784"
+      ".806",
+      ".794"
      ],
      "made_attempted": [
-      "95/119",
-      "109/139"
+      "100/124",
+      "123/155"
      ],
      "winner": "Hewon the game"
     },
     {
      "name": "3PTM",
      "values": [
-      "67",
-      "72"
+      "78",
+      "77"
      ],
-     "winner": "hyun's Team"
+     "winner": "Hewon the game"
     },
     {
      "name": "PTS",
      "values": [
-      "648",
-      "661"
+      "708",
+      "706"
      ],
-     "winner": "hyun's Team"
+     "winner": "Hewon the game"
     },
     {
      "name": "REB",
      "values": [
-      "219",
-      "269"
+      "240",
+      "284"
      ],
      "winner": "hyun's Team"
     },
     {
      "name": "AST",
      "values": [
-      "156",
-      "139"
+      "173",
+      "151"
      ],
      "winner": "Hewon the game"
     },
     {
      "name": "ST",
      "values": [
-      "35",
-      "49"
+      "40",
+      "51"
      ],
      "winner": "hyun's Team"
     },
     {
      "name": "BLK",
      "values": [
-      "31",
+      "34",
       "24"
      ],
      "winner": "Hewon the game"
@@ -672,16 +672,16 @@
     {
      "name": "TO",
      "values": [
-      "79",
-      "75"
+      "85",
+      "82"
      ],
      "winner": "hyun's Team"
     },
     {
      "name": "DD",
      "values": [
-      "3",
-      "9"
+      "4",
+      "10"
      ],
      "winner": "hyun's Team"
     }
@@ -698,69 +698,69 @@
     "3-7-0"
    ],
    "winner": "Team Jaewon",
-   "status": "midevent",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".482",
-      ".532"
+      ".480",
+      ".515"
      ],
      "made_attempted": [
-      "275/571",
-      "215/404"
+      "293/610",
+      "248/482"
      ],
      "winner": "YoungHun`s Team Bravo"
     },
     {
      "name": "FT%",
      "values": [
-      ".845",
-      ".705"
+      ".856",
+      ".709"
      ],
      "made_attempted": [
-      "120/142",
-      "105/149"
+      "137/160",
+      "117/165"
      ],
      "winner": "Team Jaewon"
     },
     {
      "name": "3PTM",
      "values": [
-      "82",
-      "39"
+      "95",
+      "40"
      ],
      "winner": "Team Jaewon"
     },
     {
      "name": "PTS",
      "values": [
-      "752",
-      "574"
+      "818",
+      "653"
      ],
      "winner": "Team Jaewon"
     },
     {
      "name": "REB",
      "values": [
-      "209",
-      "173"
+      "219",
+      "206"
      ],
      "winner": "Team Jaewon"
     },
     {
      "name": "AST",
      "values": [
-      "241",
-      "142"
+      "252",
+      "160"
      ],
      "winner": "Team Jaewon"
     },
     {
      "name": "ST",
      "values": [
-      "47",
-      "30"
+      "50",
+      "34"
      ],
      "winner": "Team Jaewon"
     },
@@ -768,15 +768,15 @@
      "name": "BLK",
      "values": [
       "26",
-      "27"
+      "34"
      ],
      "winner": "YoungHun`s Team Bravo"
     },
     {
      "name": "TO",
      "values": [
-      "103",
-      "72"
+      "108",
+      "85"
      ],
      "winner": "YoungHun`s Team Bravo"
     },
@@ -784,7 +784,7 @@
      "name": "DD",
      "values": [
       "10",
-      "5"
+      "6"
      ],
      "winner": "Team Jaewon"
     }
@@ -797,99 +797,99 @@
     "Kharami"
    ],
    "score": [
-    "4-5-1",
-    "5-4-1"
+    "5-5-0",
+    "5-5-0"
    ],
-   "winner": "Kharami",
-   "status": "midevent",
+   "winner": null,
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".489",
-      ".488"
+      ".502",
+      ".484"
      ],
      "made_attempted": [
-      "208/425",
-      "243/498"
+      "240/478",
+      "265/547"
      ],
      "winner": "CHAN"
     },
     {
      "name": "FT%",
      "values": [
-      ".817",
-      ".689"
+      ".816",
+      ".711"
      ],
      "made_attempted": [
-      "76/93",
-      "111/161"
+      "93/114",
+      "128/180"
      ],
      "winner": "CHAN"
     },
     {
      "name": "3PTM",
      "values": [
-      "63",
-      "71"
+      "66",
+      "79"
      ],
      "winner": "Kharami"
     },
     {
      "name": "PTS",
      "values": [
-      "555",
-      "668"
+      "639",
+      "737"
      ],
      "winner": "Kharami"
     },
     {
      "name": "REB",
      "values": [
-      "234",
-      "260"
+      "274",
+      "276"
      ],
      "winner": "Kharami"
     },
     {
      "name": "AST",
      "values": [
-      "109",
-      "198"
+      "122",
+      "221"
      ],
      "winner": "Kharami"
     },
     {
      "name": "ST",
      "values": [
-      "36",
-      "45"
+      "38",
+      "46"
      ],
      "winner": "Kharami"
     },
     {
      "name": "BLK",
      "values": [
-      "31",
-      "23"
+      "34",
+      "24"
      ],
      "winner": "CHAN"
     },
     {
      "name": "TO",
      "values": [
-      "71",
-      "89"
+      "75",
+      "102"
      ],
      "winner": "CHAN"
     },
     {
      "name": "DD",
      "values": [
-      "6",
+      "8",
       "6"
      ],
-     "winner": "tie"
+     "winner": "CHAN"
     }
    ]
   },
@@ -904,93 +904,93 @@
     "3-6-1"
    ],
    "winner": "SEOB's ME7O team",
-   "status": "midevent",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".435",
-      ".462"
+      ".440",
+      ".457"
      ],
      "made_attempted": [
-      "199/457",
-      "187/405"
+      "229/520",
+      "200/438"
      ],
      "winner": "IN's WooSSa Team"
     },
     {
      "name": "FT%",
      "values": [
-      ".823",
-      ".772"
+      ".832",
+      ".750"
      ],
      "made_attempted": [
-      "130/158",
-      "88/114"
+      "149/179",
+      "96/128"
      ],
      "winner": "SEOB's ME7O team"
     },
     {
      "name": "3PTM",
      "values": [
-      "70",
-      "47"
+      "78",
+      "50"
      ],
      "winner": "SEOB's ME7O team"
     },
     {
      "name": "PTS",
      "values": [
-      "598",
-      "509"
+      "685",
+      "546"
      ],
      "winner": "SEOB's ME7O team"
     },
     {
      "name": "REB",
      "values": [
-      "213",
-      "210"
+      "239",
+      "237"
      ],
      "winner": "SEOB's ME7O team"
     },
     {
      "name": "AST",
      "values": [
-      "138",
-      "176"
+      "159",
+      "193"
      ],
      "winner": "IN's WooSSa Team"
     },
     {
      "name": "ST",
      "values": [
-      "36",
-      "32"
+      "42",
+      "37"
      ],
      "winner": "SEOB's ME7O team"
     },
     {
      "name": "BLK",
      "values": [
-      "19",
-      "25"
+      "23",
+      "34"
      ],
      "winner": "IN's WooSSa Team"
     },
     {
      "name": "TO",
      "values": [
-      "62",
-      "78"
+      "68",
+      "87"
      ],
      "winner": "SEOB's ME7O team"
     },
     {
      "name": "DD",
      "values": [
-      "7",
-      "7"
+      "8",
+      "8"
      ],
      "winner": "tie"
     }
@@ -1007,92 +1007,92 @@
     "1-9-0"
    ],
    "winner": "Jaehun's Matchless Team",
-   "status": "midevent",
+   "status": "postevent",
    "categories": [
     {
      "name": "FG%",
      "values": [
-      ".478",
-      ".423"
+      ".481",
+      ".429"
      ],
      "made_attempted": [
-      "272/569",
-      "221/523"
+      "309/642",
+      "237/553"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "FT%",
      "values": [
-      ".819",
-      ".797"
+      ".820",
+      ".801"
      ],
      "made_attempted": [
-      "127/155",
-      "137/172"
+      "146/178",
+      "145/181"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "3PTM",
      "values": [
-      "81",
-      "64"
+      "87",
+      "69"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "PTS",
      "values": [
-      "752",
-      "643"
+      "851",
+      "688"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "REB",
      "values": [
-      "226",
-      "160"
+      "253",
+      "177"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "AST",
      "values": [
-      "143",
-      "129"
+      "160",
+      "134"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "ST",
      "values": [
-      "54",
-      "41"
+      "61",
+      "42"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "BLK",
      "values": [
-      "26",
-      "24"
+      "30",
+      "27"
      ],
      "winner": "Jaehun's Matchless Team"
     },
     {
      "name": "TO",
      "values": [
-      "83",
-      "63"
+      "92",
+      "70"
      ],
      "winner": "ALTMAN_CH"
     },
     {
      "name": "DD",
      "values": [
-      "5",
+      "6",
       "1"
      ],
      "winner": "Jaehun's Matchless Team"
@@ -1104,83 +1104,83 @@
   {
    "id": "S1",
    "team": "hyun's Team",
-   "w": 40,
-   "l": 19,
+   "w": 44,
+   "l": 25,
    "t": 1,
-   "record": "40-19-1",
-   "pct": 0.675,
+   "record": "44-25-1",
+   "pct": 0.636,
    "rank": 1,
    "prev_rank": 1,
    "change": 0
   },
   {
    "id": "S2",
-   "team": "Team Scott",
-   "w": 34,
-   "l": 22,
-   "t": 4,
-   "record": "34-22-4",
-   "pct": 0.6,
+   "team": "Jaehun's Matchless Team",
+   "w": 42,
+   "l": 27,
+   "t": 1,
+   "record": "42-27-1",
+   "pct": 0.607,
    "rank": 2,
-   "prev_rank": 2,
-   "change": 0
+   "prev_rank": 6,
+   "change": 4
   },
   {
    "id": "S3",
    "team": "Baesen",
-   "w": 34,
-   "l": 24,
+   "w": 41,
+   "l": 27,
    "t": 2,
-   "record": "34-24-2",
-   "pct": 0.583,
+   "record": "41-27-2",
+   "pct": 0.6,
    "rank": 3,
-   "prev_rank": 8,
-   "change": 5
+   "prev_rank": 3,
+   "change": 0
   },
   {
    "id": "S4",
-   "team": "Team Jaewon",
-   "w": 33,
-   "l": 25,
-   "t": 2,
-   "record": "33-25-2",
-   "pct": 0.567,
+   "team": "TEAM G-JAY",
+   "w": 41,
+   "l": 28,
+   "t": 1,
+   "record": "41-28-1",
+   "pct": 0.593,
    "rank": 4,
-   "prev_rank": 3,
-   "change": -1
+   "prev_rank": 7,
+   "change": 3
   },
   {
    "id": "S5",
-   "team": "Hanseong's Team",
-   "w": 33,
-   "l": 26,
-   "t": 1,
-   "record": "33-26-1",
-   "pct": 0.558,
+   "team": "Team Jaewon",
+   "w": 40,
+   "l": 28,
+   "t": 2,
+   "record": "40-28-2",
+   "pct": 0.586,
    "rank": 5,
-   "prev_rank": 11,
-   "change": 6
+   "prev_rank": 4,
+   "change": -1
   },
   {
    "id": "S6",
-   "team": "Jaehun's Matchless Team",
-   "w": 33,
-   "l": 26,
-   "t": 1,
-   "record": "33-26-1",
-   "pct": 0.558,
+   "team": "Team Scott",
+   "w": 38,
+   "l": 27,
+   "t": 5,
+   "record": "38-27-5",
+   "pct": 0.579,
    "rank": 6,
-   "prev_rank": 7,
-   "change": 1
+   "prev_rank": 2,
+   "change": -4
   },
   {
    "id": "S7",
-   "team": "TEAM G-JAY",
-   "w": 33,
-   "l": 26,
-   "t": 1,
-   "record": "33-26-1",
-   "pct": 0.558,
+   "team": "Hanseong's Team",
+   "w": 38,
+   "l": 30,
+   "t": 2,
+   "record": "38-30-2",
+   "pct": 0.557,
    "rank": 7,
    "prev_rank": 5,
    "change": -2
@@ -1188,107 +1188,107 @@
   {
    "id": "S8",
    "team": "Kharami",
-   "w": 32,
-   "l": 28,
+   "w": 37,
+   "l": 33,
    "t": 0,
-   "record": "32-28-0",
-   "pct": 0.533,
+   "record": "37-33-0",
+   "pct": 0.529,
    "rank": 8,
-   "prev_rank": 6,
-   "change": -2
+   "prev_rank": 8,
+   "change": 0
   },
   {
    "id": "S9",
-   "team": "IN's WooSSa Team",
-   "w": 29,
-   "l": 28,
-   "t": 3,
-   "record": "29-28-3",
-   "pct": 0.508,
+   "team": "Hewon the game",
+   "w": 35,
+   "l": 33,
+   "t": 2,
+   "record": "35-33-2",
+   "pct": 0.514,
    "rank": 9,
    "prev_rank": 10,
    "change": 1
   },
   {
    "id": "S10",
-   "team": "Hewon the game",
-   "w": 29,
-   "l": 29,
-   "t": 2,
-   "record": "29-29-2",
-   "pct": 0.5,
+   "team": "IN's WooSSa Team",
+   "w": 32,
+   "l": 34,
+   "t": 4,
+   "record": "32-34-4",
+   "pct": 0.486,
    "rank": 10,
-   "prev_rank": 4,
-   "change": -6
+   "prev_rank": 9,
+   "change": -1
   },
   {
    "id": "S11",
-   "team": "YoungHun`s Team Bravo",
-   "w": 28,
-   "l": 29,
+   "team": "SEOB's ME7O team",
+   "w": 31,
+   "l": 36,
    "t": 3,
-   "record": "28-29-3",
-   "pct": 0.492,
+   "record": "31-36-3",
+   "pct": 0.464,
    "rank": 11,
-   "prev_rank": 9,
-   "change": -2
+   "prev_rank": 12,
+   "change": 1
   },
   {
    "id": "S12",
-   "team": "SEOB's ME7O team",
-   "w": 25,
-   "l": 33,
-   "t": 2,
-   "record": "25-33-2",
-   "pct": 0.433,
+   "team": "YoungHun`s Team Bravo",
+   "w": 31,
+   "l": 36,
+   "t": 3,
+   "record": "31-36-3",
+   "pct": 0.464,
    "rank": 12,
-   "prev_rank": 14,
-   "change": 2
+   "prev_rank": 11,
+   "change": -1
   },
   {
    "id": "S13",
-   "team": "TheMan",
-   "w": 23,
-   "l": 34,
-   "t": 3,
-   "record": "23-34-3",
-   "pct": 0.408,
+   "team": "CHAN",
+   "w": 28,
+   "l": 40,
+   "t": 2,
+   "record": "28-40-2",
+   "pct": 0.414,
    "rank": 13,
-   "prev_rank": 15,
-   "change": 2
+   "prev_rank": 14,
+   "change": 1
   },
   {
    "id": "S14",
-   "team": "CHAN",
-   "w": 23,
-   "l": 35,
-   "t": 2,
-   "record": "23-35-2",
-   "pct": 0.4,
+   "team": "TheMan",
+   "w": 25,
+   "l": 42,
+   "t": 3,
+   "record": "25-42-3",
+   "pct": 0.379,
    "rank": 14,
-   "prev_rank": 12,
-   "change": -2
+   "prev_rank": 13,
+   "change": -1
   },
   {
    "id": "S15",
    "team": "ALTMAN_CH",
-   "w": 21,
-   "l": 37,
+   "w": 22,
+   "l": 46,
    "t": 2,
-   "record": "21-37-2",
-   "pct": 0.367,
+   "record": "22-46-2",
+   "pct": 0.329,
    "rank": 15,
-   "prev_rank": 13,
-   "change": -2
+   "prev_rank": 15,
+   "change": 0
   },
   {
    "id": "S16",
    "team": "Cho",
-   "w": 15,
-   "l": 44,
+   "w": 18,
+   "l": 51,
    "t": 1,
-   "record": "15-44-1",
-   "pct": 0.258,
+   "record": "18-51-1",
+   "pct": 0.264,
    "rank": 16,
    "prev_rank": 16,
    "change": 0
@@ -1325,7 +1325,7 @@
       "TO": 17,
       "DD": 0
      },
-     "score": 6.15
+     "score": 5.35
     },
     {
      "name": "Cam Spencer",
@@ -1345,7 +1345,7 @@
       "TO": 10,
       "DD": 0
      },
-     "score": 4.1
+     "score": 3.52
     },
     {
      "name": "Dillon Brooks",
@@ -1365,7 +1365,7 @@
       "TO": 14,
       "DD": 0
      },
-     "score": 3.15
+     "score": 2.7
     },
     {
      "name": "Brandin Podziemski",
@@ -1385,7 +1385,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": 2.62
+     "score": 2.13
     },
     {
      "name": "OG Anunoby",
@@ -1405,7 +1405,7 @@
       "TO": 3,
       "DD": 1
      },
-     "score": 2.18
+     "score": 1.7
     },
     {
      "name": "Naz Reid",
@@ -1425,27 +1425,7 @@
       "TO": 16,
       "DD": 2
      },
-     "score": 1.29
-    },
-    {
-     "name": "Julian Champagnie",
-     "nba_team": "SAS",
-     "games": 4,
-     "line": {
-      "FGM/A": "12/34",
-      "FG%": 0.353,
-      "FTM/A": "4/4",
-      "FT%": 1.0,
-      "3PTM": 11,
-      "PTS": 39,
-      "REB": 19,
-      "AST": 10,
-      "ST": 4,
-      "BLK": 4,
-      "TO": 4,
-      "DD": 0
-     },
-     "score": -0.18
+     "score": 0.83
     },
     {
      "name": "James Harden",
@@ -1465,7 +1445,27 @@
       "TO": 13,
       "DD": 0
      },
-     "score": -0.22
+     "score": -0.52
+    },
+    {
+     "name": "Julian Champagnie",
+     "nba_team": "SAS",
+     "games": 5,
+     "line": {
+      "FGM/A": "13/42",
+      "FG%": 0.31,
+      "FTM/A": "4/4",
+      "FT%": 1.0,
+      "3PTM": 11,
+      "PTS": 41,
+      "REB": 23,
+      "AST": 10,
+      "ST": 4,
+      "BLK": 4,
+      "TO": 4,
+      "DD": 0
+     },
+     "score": -0.78
     },
     {
      "name": "Kyle Kuzma",
@@ -1485,7 +1485,27 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -3.16
+     "score": -3.34
+    },
+    {
+     "name": "Tobias Harris",
+     "nba_team": "SAS",
+     "games": 1,
+     "line": {
+      "FGM/A": "2/5",
+      "FG%": 0.4,
+      "FTM/A": "1/2",
+      "FT%": 0.5,
+      "3PTM": 1,
+      "PTS": 6,
+      "REB": 4,
+      "AST": 1,
+      "ST": 1,
+      "BLK": 1,
+      "TO": 2,
+      "DD": 0
+     },
+     "score": -6.65
     },
     {
      "name": "Jalen Duren",
@@ -1560,7 +1580,7 @@
       "TO": 13,
       "DD": 4
      },
-     "score": 8.57
+     "score": 7.63
     },
     {
      "name": "Moussa Diabaté",
@@ -1580,7 +1600,27 @@
       "TO": 7,
       "DD": 2
      },
-     "score": 5.73
+     "score": 5.01
+    },
+    {
+     "name": "Kevin Durant",
+     "nba_team": "HOU",
+     "games": 5,
+     "line": {
+      "FGM/A": "39/66",
+      "FG%": 0.591,
+      "FTM/A": "23/27",
+      "FT%": 0.852,
+      "3PTM": 11,
+      "PTS": 112,
+      "REB": 17,
+      "AST": 26,
+      "ST": 4,
+      "BLK": 2,
+      "TO": 10,
+      "DD": 0
+     },
+     "score": 4.13
     },
     {
      "name": "Cedric Coward",
@@ -1600,7 +1640,7 @@
       "TO": 19,
       "DD": 2
      },
-     "score": 3.73
+     "score": 3.12
     },
     {
      "name": "VJ Edgecombe",
@@ -1620,27 +1660,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": 2.46
-    },
-    {
-     "name": "Kevin Durant",
-     "nba_team": "HOU",
-     "games": 4,
-     "line": {
-      "FGM/A": "29/47",
-      "FG%": 0.617,
-      "FTM/A": "18/20",
-      "FT%": 0.9,
-      "3PTM": 10,
-      "PTS": 86,
-      "REB": 14,
-      "AST": 20,
-      "ST": 3,
-      "BLK": 1,
-      "TO": 9,
-      "DD": 0
-     },
-     "score": 2.34
+     "score": 1.93
     },
     {
      "name": "Nickeil Alexander-Walker",
@@ -1660,7 +1680,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": 1.81
+     "score": 1.34
     },
     {
      "name": "Brayden Burries",
@@ -1680,7 +1700,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": -0.33
+     "score": -0.6
     },
     {
      "name": "Collin Murray-Boyles",
@@ -1700,7 +1720,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -1.93
+     "score": -2.09
     },
     {
      "name": "Ayo Dosunmu",
@@ -1720,7 +1740,7 @@
       "TO": 8,
       "DD": 0
      },
-     "score": -2.24
+     "score": -2.46
     },
     {
      "name": "Paolo Banchero",
@@ -1751,9 +1771,9 @@
    "team_id": 2,
    "manager": null,
    "adds": {
-    "week": 3,
+    "week": 4,
     "week_limit": 4,
-    "season": 20,
+    "season": 21,
     "season_limit": 100
    },
    "players": [
@@ -1775,7 +1795,7 @@
       "TO": 2,
       "DD": 2
      },
-     "score": 9.01
+     "score": 8.07
     },
     {
      "name": "Deni Avdija",
@@ -1795,27 +1815,47 @@
       "TO": 25,
       "DD": 3
      },
-     "score": 5.43
+     "score": 4.5
     },
     {
      "name": "Isaiah Joe",
      "nba_team": "DET",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "22/51",
-      "FG%": 0.431,
-      "FTM/A": "7/7",
-      "FT%": 1.0,
-      "3PTM": 15,
-      "PTS": 66,
-      "REB": 14,
-      "AST": 19,
+      "FGM/A": "24/59",
+      "FG%": 0.407,
+      "FTM/A": "7/9",
+      "FT%": 0.778,
+      "3PTM": 16,
+      "PTS": 71,
+      "REB": 17,
+      "AST": 23,
       "ST": 12,
-      "BLK": 2,
-      "TO": 6,
+      "BLK": 3,
+      "TO": 9,
       "DD": 1
      },
-     "score": 5.41
+     "score": 4.38
+    },
+    {
+     "name": "Aaron Nesmith",
+     "nba_team": "IND",
+     "games": 5,
+     "line": {
+      "FGM/A": "25/51",
+      "FG%": 0.49,
+      "FTM/A": "18/22",
+      "FT%": 0.818,
+      "3PTM": 13,
+      "PTS": 81,
+      "REB": 23,
+      "AST": 15,
+      "ST": 4,
+      "BLK": 1,
+      "TO": 7,
+      "DD": 0
+     },
+     "score": 1.14
     },
     {
      "name": "Jalen Brunson",
@@ -1835,7 +1875,7 @@
       "TO": 9,
       "DD": 0
      },
-     "score": 0.36
+     "score": -0.09
     },
     {
      "name": "Josh Hart",
@@ -1855,7 +1895,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -1.21
+     "score": -1.44
     },
     {
      "name": "Jarrett Allen",
@@ -1875,27 +1915,27 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -2.2
+     "score": -2.42
     },
     {
-     "name": "Aaron Nesmith",
-     "nba_team": "IND",
-     "games": 4,
+     "name": "Jared McCain",
+     "nba_team": "OKC",
+     "games": 1,
      "line": {
-      "FGM/A": "17/37",
-      "FG%": 0.459,
-      "FTM/A": "8/11",
-      "FT%": 0.727,
-      "3PTM": 7,
-      "PTS": 49,
-      "REB": 17,
-      "AST": 12,
-      "ST": 4,
-      "BLK": 1,
-      "TO": 7,
+      "FGM/A": "6/13",
+      "FG%": 0.462,
+      "FTM/A": "1/1",
+      "FT%": 1.0,
+      "3PTM": 4,
+      "PTS": 17,
+      "REB": 2,
+      "AST": 3,
+      "ST": 1,
+      "BLK": 0,
+      "TO": 1,
       "DD": 0
      },
-     "score": -2.28
+     "score": -5.57
     },
     {
      "name": "Kyle Filipowski",
@@ -1915,7 +1955,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -6.41
+     "score": -6.26
     },
     {
      "name": "Ousmane Dieng",
@@ -1935,7 +1975,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -6.81
+     "score": -6.73
     },
     {
      "name": "Jordan Poole",
@@ -1955,7 +1995,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -6.98
+     "score": -6.77
     },
     {
      "name": "Cade Cunningham",
@@ -2054,22 +2094,22 @@
     {
      "name": "Devin Vassell",
      "nba_team": "SAS",
-     "games": 5,
+     "games": 6,
      "line": {
-      "FGM/A": "25/50",
-      "FG%": 0.5,
-      "FTM/A": "6/7",
-      "FT%": 0.857,
-      "3PTM": 14,
-      "PTS": 70,
-      "REB": 18,
-      "AST": 22,
-      "ST": 11,
+      "FGM/A": "29/60",
+      "FG%": 0.483,
+      "FTM/A": "8/10",
+      "FT%": 0.8,
+      "3PTM": 16,
+      "PTS": 82,
+      "REB": 23,
+      "AST": 23,
+      "ST": 14,
       "BLK": 6,
-      "TO": 5,
+      "TO": 7,
       "DD": 0
      },
-     "score": 6.9
+     "score": 7.6
     },
     {
      "name": "Donovan Mitchell",
@@ -2089,7 +2129,7 @@
       "TO": 11,
       "DD": 0
      },
-     "score": 4.81
+     "score": 4.15
     },
     {
      "name": "Joel Embiid",
@@ -2109,7 +2149,7 @@
       "TO": 11,
       "DD": 2
      },
-     "score": 4.77
+     "score": 4.01
     },
     {
      "name": "AJ Dybantsa",
@@ -2129,27 +2169,27 @@
       "TO": 14,
       "DD": 3
      },
-     "score": 3.32
+     "score": 2.66
     },
     {
      "name": "Stephon Castle",
      "nba_team": "SAS",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "23/59",
-      "FG%": 0.39,
-      "FTM/A": "17/24",
-      "FT%": 0.708,
-      "3PTM": 13,
-      "PTS": 76,
-      "REB": 29,
-      "AST": 21,
-      "ST": 4,
-      "BLK": 4,
-      "TO": 7,
+      "FGM/A": "29/74",
+      "FG%": 0.392,
+      "FTM/A": "21/32",
+      "FT%": 0.656,
+      "3PTM": 14,
+      "PTS": 93,
+      "REB": 35,
+      "AST": 27,
+      "ST": 6,
+      "BLK": 5,
+      "TO": 11,
       "DD": 1
      },
-     "score": 2.2
+     "score": 2.32
     },
     {
      "name": "Tristan da Silva",
@@ -2169,7 +2209,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": 0.56
+     "score": 0.28
     },
     {
      "name": "Anthony Black",
@@ -2189,7 +2229,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -0.83
+     "score": -1.08
     },
     {
      "name": "Aaron Gordon",
@@ -2209,7 +2249,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -1.93
+     "score": -2.12
     },
     {
      "name": "Ja Morant",
@@ -2229,7 +2269,7 @@
       "TO": 13,
       "DD": 0
      },
-     "score": -2.9
+     "score": -3.06
     },
     {
      "name": "Evan Mobley",
@@ -2249,7 +2289,7 @@
       "TO": 4,
       "DD": 1
      },
-     "score": -5.32
+     "score": -5.33
     }
    ],
    "benched": []
@@ -2266,6 +2306,26 @@
     "season_limit": 100
    },
    "players": [
+    {
+     "name": "Jakob Poeltl",
+     "nba_team": "TOR",
+     "games": 5,
+     "line": {
+      "FGM/A": "31/53",
+      "FG%": 0.585,
+      "FTM/A": "7/9",
+      "FT%": 0.778,
+      "3PTM": 0,
+      "PTS": 69,
+      "REB": 50,
+      "AST": 10,
+      "ST": 4,
+      "BLK": 7,
+      "TO": 12,
+      "DD": 3
+     },
+     "score": 4.95
+    },
     {
      "name": "Luka Dončić",
      "nba_team": "LAL",
@@ -2284,7 +2344,7 @@
       "TO": 15,
       "DD": 2
      },
-     "score": 3.77
+     "score": 3.14
     },
     {
      "name": "Walker Kessler",
@@ -2304,27 +2364,27 @@
       "TO": 6,
       "DD": 3
      },
-     "score": 2.86
+     "score": 2.19
     },
     {
-     "name": "Jakob Poeltl",
-     "nba_team": "TOR",
-     "games": 4,
+     "name": "John Collins",
+     "nba_team": "DET",
+     "games": 5,
      "line": {
-      "FGM/A": "24/39",
-      "FG%": 0.615,
-      "FTM/A": "7/9",
-      "FT%": 0.778,
-      "3PTM": 0,
-      "PTS": 55,
-      "REB": 37,
-      "AST": 9,
-      "ST": 3,
-      "BLK": 5,
-      "TO": 11,
-      "DD": 2
+      "FGM/A": "34/58",
+      "FG%": 0.586,
+      "FTM/A": "10/17",
+      "FT%": 0.588,
+      "3PTM": 14,
+      "PTS": 92,
+      "REB": 23,
+      "AST": 5,
+      "ST": 6,
+      "BLK": 3,
+      "TO": 6,
+      "DD": 0
      },
-     "score": 2.08
+     "score": 1.91
     },
     {
      "name": "Brice Sensabaugh",
@@ -2344,67 +2404,47 @@
       "TO": 6,
       "DD": 0
      },
-     "score": 1.25
-    },
-    {
-     "name": "Darius Garland",
-     "nba_team": "LAC",
-     "games": 4,
-     "line": {
-      "FGM/A": "28/57",
-      "FG%": 0.491,
-      "FTM/A": "8/9",
-      "FT%": 0.889,
-      "3PTM": 10,
-      "PTS": 74,
-      "REB": 7,
-      "AST": 29,
-      "ST": 2,
-      "BLK": 0,
-      "TO": 11,
-      "DD": 0
-     },
-     "score": -0.9
-    },
-    {
-     "name": "John Collins",
-     "nba_team": "DET",
-     "games": 4,
-     "line": {
-      "FGM/A": "26/45",
-      "FG%": 0.578,
-      "FTM/A": "9/15",
-      "FT%": 0.6,
-      "3PTM": 12,
-      "PTS": 73,
-      "REB": 14,
-      "AST": 3,
-      "ST": 4,
-      "BLK": 1,
-      "TO": 5,
-      "DD": 0
-     },
-     "score": -1.02
+     "score": 0.89
     },
     {
      "name": "Jalen Smith",
      "nba_team": "CHI",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "20/40",
-      "FG%": 0.5,
+      "FGM/A": "22/46",
+      "FG%": 0.478,
       "FTM/A": "4/6",
       "FT%": 0.667,
       "3PTM": 11,
-      "PTS": 55,
-      "REB": 25,
-      "AST": 10,
-      "ST": 1,
+      "PTS": 59,
+      "REB": 35,
+      "AST": 14,
+      "ST": 2,
       "BLK": 3,
       "TO": 13,
       "DD": 1
      },
-     "score": -1.12
+     "score": -0.02
+    },
+    {
+     "name": "Darius Garland",
+     "nba_team": "LAC",
+     "games": 5,
+     "line": {
+      "FGM/A": "40/78",
+      "FG%": 0.513,
+      "FTM/A": "11/14",
+      "FT%": 0.786,
+      "3PTM": 11,
+      "PTS": 102,
+      "REB": 11,
+      "AST": 36,
+      "ST": 3,
+      "BLK": 0,
+      "TO": 19,
+      "DD": 0
+     },
+     "score": -0.44
     },
     {
      "name": "Paul George",
@@ -2424,7 +2464,7 @@
       "TO": 7,
       "DD": 1
      },
-     "score": -2.79
+     "score": -2.91
     },
     {
      "name": "Terrence Shannon Jr.",
@@ -2444,7 +2484,7 @@
       "TO": 8,
       "DD": 0
      },
-     "score": -3.33
+     "score": -3.44
     },
     {
      "name": "Precious Achiuwa",
@@ -2464,27 +2504,47 @@
       "TO": 1,
       "DD": 0
      },
-     "score": -6.38
+     "score": -6.24
     },
     {
      "name": "RJ Barrett",
      "nba_team": "TOR",
-     "games": 1,
+     "games": 2,
      "line": {
-      "FGM/A": "7/13",
-      "FG%": 0.538,
-      "FTM/A": "1/4",
-      "FT%": 0.25,
-      "3PTM": 2,
-      "PTS": 17,
-      "REB": 3,
-      "AST": 3,
-      "ST": 0,
+      "FGM/A": "12/26",
+      "FG%": 0.462,
+      "FTM/A": "5/10",
+      "FT%": 0.5,
+      "3PTM": 4,
+      "PTS": 33,
+      "REB": 5,
+      "AST": 8,
+      "ST": 1,
       "BLK": 0,
-      "TO": 1,
+      "TO": 4,
       "DD": 0
      },
-     "score": -7.17
+     "score": -6.41
+    },
+    {
+     "name": "De'Andre Hunter",
+     "nba_team": "SAC",
+     "games": 1,
+     "line": {
+      "FGM/A": "4/12",
+      "FG%": 0.333,
+      "FTM/A": "3/4",
+      "FT%": 0.75,
+      "3PTM": 3,
+      "PTS": 14,
+      "REB": 2,
+      "AST": 1,
+      "ST": 1,
+      "BLK": 0,
+      "TO": 2,
+      "DD": 0
+     },
+     "score": -6.73
     }
    ],
    "benched": [
@@ -2539,27 +2599,27 @@
       "TO": 7,
       "DD": 5
      },
-     "score": 15.57
+     "score": 13.94
     },
     {
      "name": "Alperen Şengün",
      "nba_team": "HOU",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "40/67",
-      "FG%": 0.597,
+      "FGM/A": "49/82",
+      "FG%": 0.598,
       "FTM/A": "20/27",
       "FT%": 0.741,
       "3PTM": 2,
-      "PTS": 102,
-      "REB": 35,
-      "AST": 35,
-      "ST": 2,
+      "PTS": 120,
+      "REB": 43,
+      "AST": 46,
+      "ST": 3,
       "BLK": 3,
-      "TO": 13,
-      "DD": 3
+      "TO": 19,
+      "DD": 4
      },
-     "score": 5.98
+     "score": 7.75
     },
     {
      "name": "Franz Wagner",
@@ -2579,7 +2639,7 @@
       "TO": 17,
       "DD": 1
      },
-     "score": 2.86
+     "score": 2.29
     },
     {
      "name": "Coby White",
@@ -2599,27 +2659,27 @@
       "TO": 15,
       "DD": 0
      },
-     "score": 2.0
+     "score": 1.53
     },
     {
      "name": "Mikel Brown Jr.",
      "nba_team": "BKN",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "26/52",
-      "FG%": 0.5,
-      "FTM/A": "9/10",
-      "FT%": 0.9,
-      "3PTM": 13,
-      "PTS": 74,
-      "REB": 10,
-      "AST": 17,
+      "FGM/A": "32/69",
+      "FG%": 0.464,
+      "FTM/A": "11/12",
+      "FT%": 0.917,
+      "3PTM": 17,
+      "PTS": 92,
+      "REB": 15,
+      "AST": 21,
       "ST": 3,
       "BLK": 1,
-      "TO": 9,
+      "TO": 12,
       "DD": 0
      },
-     "score": 0.06
+     "score": 0.82
     },
     {
      "name": "LeBron James",
@@ -2639,7 +2699,7 @@
       "TO": 12,
       "DD": 0
      },
-     "score": -0.32
+     "score": -0.63
     },
     {
      "name": "Matisse Thybulle",
@@ -2659,27 +2719,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -1.46
-    },
-    {
-     "name": "De'Anthony Melton",
-     "nba_team": "GSW",
-     "games": 3,
-     "line": {
-      "FGM/A": "10/25",
-      "FG%": 0.4,
-      "FTM/A": "6/8",
-      "FT%": 0.75,
-      "3PTM": 3,
-      "PTS": 29,
-      "REB": 8,
-      "AST": 9,
-      "ST": 7,
-      "BLK": 2,
-      "TO": 7,
-      "DD": 0
-     },
-     "score": -3.26
+     "score": -1.59
     },
     {
      "name": "Andrew Wiggins",
@@ -2699,27 +2739,87 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -3.27
+     "score": -3.33
+    },
+    {
+     "name": "De'Anthony Melton",
+     "nba_team": "GSW",
+     "games": 3,
+     "line": {
+      "FGM/A": "10/25",
+      "FG%": 0.4,
+      "FTM/A": "6/8",
+      "FT%": 0.75,
+      "3PTM": 3,
+      "PTS": 29,
+      "REB": 8,
+      "AST": 9,
+      "ST": 7,
+      "BLK": 2,
+      "TO": 7,
+      "DD": 0
+     },
+     "score": -3.34
     },
     {
      "name": "Maxime Raynaud",
      "nba_team": "SAC",
+     "games": 2,
+     "line": {
+      "FGM/A": "8/12",
+      "FG%": 0.667,
+      "FTM/A": "2/2",
+      "FT%": 1.0,
+      "3PTM": 2,
+      "PTS": 20,
+      "REB": 8,
+      "AST": 10,
+      "ST": 0,
+      "BLK": 1,
+      "TO": 3,
+      "DD": 0
+     },
+     "score": -4.44
+    },
+    {
+     "name": "Duncan Robinson",
+     "nba_team": "DET",
      "games": 1,
      "line": {
-      "FGM/A": "2/5",
-      "FG%": 0.4,
+      "FGM/A": "4/13",
+      "FG%": 0.308,
+      "FTM/A": "7/8",
+      "FT%": 0.875,
+      "3PTM": 3,
+      "PTS": 18,
+      "REB": 3,
+      "AST": 2,
+      "ST": 1,
+      "BLK": 0,
+      "TO": 2,
+      "DD": 0
+     },
+     "score": -6.18
+    },
+    {
+     "name": "Reed Sheppard",
+     "nba_team": "HOU",
+     "games": 1,
+     "line": {
+      "FGM/A": "0/5",
+      "FG%": 0.0,
       "FTM/A": "0/0",
       "FT%": null,
       "3PTM": 0,
-      "PTS": 4,
-      "REB": 2,
-      "AST": 5,
+      "PTS": 0,
+      "REB": 0,
+      "AST": 2,
       "ST": 0,
-      "BLK": 0,
-      "TO": 1,
+      "BLK": 1,
+      "TO": 0,
       "DD": 0
      },
-     "score": -7.15
+     "score": -7.36
     },
     {
      "name": "LaMelo Ball",
@@ -2789,31 +2889,51 @@
    "team_id": 5,
    "manager": null,
    "adds": {
-    "week": 3,
+    "week": 4,
     "week_limit": 4,
-    "season": 24,
+    "season": 25,
     "season_limit": 100
    },
    "players": [
     {
      "name": "Pascal Siakam",
      "nba_team": "IND",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "41/69",
-      "FG%": 0.594,
-      "FTM/A": "9/11",
-      "FT%": 0.818,
-      "3PTM": 13,
-      "PTS": 104,
-      "REB": 17,
-      "AST": 13,
-      "ST": 2,
-      "BLK": 2,
-      "TO": 3,
+      "FGM/A": "47/86",
+      "FG%": 0.547,
+      "FTM/A": "14/16",
+      "FT%": 0.875,
+      "3PTM": 15,
+      "PTS": 123,
+      "REB": 22,
+      "AST": 16,
+      "ST": 4,
+      "BLK": 4,
+      "TO": 4,
       "DD": 0
      },
-     "score": 3.8
+     "score": 6.04
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "nba_team": "BKN",
+     "games": 5,
+     "line": {
+      "FGM/A": "19/33",
+      "FG%": 0.576,
+      "FTM/A": "3/3",
+      "FT%": 1.0,
+      "3PTM": 1,
+      "PTS": 42,
+      "REB": 40,
+      "AST": 17,
+      "ST": 9,
+      "BLK": 6,
+      "TO": 7,
+      "DD": 0
+     },
+     "score": 3.59
     },
     {
      "name": "Darryn Peterson",
@@ -2833,7 +2953,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": 3.16
+     "score": 2.55
     },
     {
      "name": "Stephen Curry",
@@ -2853,27 +2973,27 @@
       "TO": 9,
       "DD": 0
      },
-     "score": 2.06
+     "score": 1.67
     },
     {
-     "name": "Day'Ron Sharpe",
-     "nba_team": "BKN",
-     "games": 4,
+     "name": "Andrew Nembhard",
+     "nba_team": "IND",
+     "games": 5,
      "line": {
-      "FGM/A": "13/24",
-      "FG%": 0.542,
-      "FTM/A": "3/3",
-      "FT%": 1.0,
-      "3PTM": 0,
-      "PTS": 29,
-      "REB": 31,
-      "AST": 16,
-      "ST": 7,
-      "BLK": 5,
-      "TO": 7,
-      "DD": 0
+      "FGM/A": "13/42",
+      "FG%": 0.31,
+      "FTM/A": "2/3",
+      "FT%": 0.667,
+      "3PTM": 7,
+      "PTS": 35,
+      "REB": 13,
+      "AST": 37,
+      "ST": 6,
+      "BLK": 2,
+      "TO": 10,
+      "DD": 2
      },
-     "score": 1.21
+     "score": 0.24
     },
     {
      "name": "Keegan Murray",
@@ -2893,7 +3013,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": 0.42
+     "score": 0.07
     },
     {
      "name": "Wendell Carter Jr.",
@@ -2913,7 +3033,7 @@
       "TO": 5,
       "DD": 1
      },
-     "score": -0.13
+     "score": -0.47
     },
     {
      "name": "Collin Gillespie",
@@ -2933,27 +3053,7 @@
       "TO": 10,
       "DD": 0
      },
-     "score": -1.5
-    },
-    {
-     "name": "Andrew Nembhard",
-     "nba_team": "IND",
-     "games": 4,
-     "line": {
-      "FGM/A": "9/31",
-      "FG%": 0.29,
-      "FTM/A": "2/3",
-      "FT%": 0.667,
-      "3PTM": 4,
-      "PTS": 24,
-      "REB": 10,
-      "AST": 27,
-      "ST": 5,
-      "BLK": 2,
-      "TO": 6,
-      "DD": 1
-     },
-     "score": -1.72
+     "score": -1.71
     },
     {
      "name": "Jalen Johnson",
@@ -2973,7 +3073,7 @@
       "TO": 17,
       "DD": 0
      },
-     "score": -2.37
+     "score": -2.62
     },
     {
      "name": "Tari Eason",
@@ -2993,7 +3093,7 @@
       "TO": 5,
       "DD": 1
      },
-     "score": -2.59
+     "score": -2.72
     },
     {
      "name": "Dylan Harper",
@@ -3013,7 +3113,47 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -2.74
+     "score": -2.85
+    },
+    {
+     "name": "Buddy Hield",
+     "nba_team": "CHI",
+     "games": 1,
+     "line": {
+      "FGM/A": "5/9",
+      "FG%": 0.556,
+      "FTM/A": "0/0",
+      "FT%": null,
+      "3PTM": 4,
+      "PTS": 14,
+      "REB": 3,
+      "AST": 1,
+      "ST": 0,
+      "BLK": 0,
+      "TO": 1,
+      "DD": 0
+     },
+     "score": -6.0
+    },
+    {
+     "name": "Jordan Poole",
+     "nba_team": "BKN",
+     "games": 1,
+     "line": {
+      "FGM/A": "1/3",
+      "FG%": 0.333,
+      "FTM/A": "0/0",
+      "FT%": null,
+      "3PTM": 1,
+      "PTS": 3,
+      "REB": 1,
+      "AST": 2,
+      "ST": 0,
+      "BLK": 0,
+      "TO": 0,
+      "DD": 0
+     },
+     "score": -6.96
     }
    ],
    "benched": [
@@ -3070,6 +3210,26 @@
    },
    "players": [
     {
+     "name": "Jayson Tatum",
+     "nba_team": "BOS",
+     "games": 5,
+     "line": {
+      "FGM/A": "42/98",
+      "FG%": 0.429,
+      "FTM/A": "33/41",
+      "FT%": 0.805,
+      "3PTM": 18,
+      "PTS": 135,
+      "REB": 40,
+      "AST": 37,
+      "ST": 6,
+      "BLK": 3,
+      "TO": 19,
+      "DD": 4
+     },
+     "score": 8.46
+    },
+    {
      "name": "Jamal Murray",
      "nba_team": "DEN",
      "games": 4,
@@ -3087,27 +3247,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": 6.26
-    },
-    {
-     "name": "Jayson Tatum",
-     "nba_team": "BOS",
-     "games": 4,
-     "line": {
-      "FGM/A": "32/74",
-      "FG%": 0.432,
-      "FTM/A": "22/28",
-      "FT%": 0.786,
-      "3PTM": 13,
-      "PTS": 99,
-      "REB": 34,
-      "AST": 26,
-      "ST": 5,
-      "BLK": 3,
-      "TO": 13,
-      "DD": 3
-     },
-     "score": 5.81
+     "score": 5.52
     },
     {
      "name": "Donovan Clingan",
@@ -3127,7 +3267,27 @@
       "TO": 5,
       "DD": 3
      },
-     "score": 5.81
+     "score": 5.0
+    },
+    {
+     "name": "Jabari Smith Jr.",
+     "nba_team": "HOU",
+     "games": 5,
+     "line": {
+      "FGM/A": "25/56",
+      "FG%": 0.446,
+      "FTM/A": "18/20",
+      "FT%": 0.9,
+      "3PTM": 10,
+      "PTS": 78,
+      "REB": 35,
+      "AST": 7,
+      "ST": 5,
+      "BLK": 2,
+      "TO": 6,
+      "DD": 1
+     },
+     "score": 2.64
     },
     {
      "name": "Dyson Daniels",
@@ -3147,27 +3307,7 @@
       "TO": 11,
       "DD": 2
      },
-     "score": 3.19
-    },
-    {
-     "name": "Jabari Smith Jr.",
-     "nba_team": "HOU",
-     "games": 4,
-     "line": {
-      "FGM/A": "22/46",
-      "FG%": 0.478,
-      "FTM/A": "15/17",
-      "FT%": 0.882,
-      "3PTM": 10,
-      "PTS": 69,
-      "REB": 26,
-      "AST": 6,
-      "ST": 4,
-      "BLK": 2,
-      "TO": 5,
-      "DD": 1
-     },
-     "score": 2.06
+     "score": 2.64
     },
     {
      "name": "P.J. Washington",
@@ -3187,7 +3327,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": 0.24
+     "score": -0.04
     },
     {
      "name": "Jonathan Kuminga",
@@ -3207,7 +3347,7 @@
       "TO": 8,
       "DD": 0
      },
-     "score": 0.12
+     "score": -0.28
     },
     {
      "name": "Christian Braun",
@@ -3227,7 +3367,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": -3.16
+     "score": -3.25
     },
     {
      "name": "Ty Jerome",
@@ -3247,7 +3387,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": -3.62
+     "score": -3.69
     },
     {
      "name": "Dejounte Murray",
@@ -3267,7 +3407,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -5.34
+     "score": -5.26
     },
     {
      "name": "Dominick Barlow",
@@ -3287,7 +3427,7 @@
       "TO": 0,
       "DD": 0
      },
-     "score": -5.87
+     "score": -5.75
     },
     {
      "name": "Kevin Porter Jr.",
@@ -3307,7 +3447,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -6.82
+     "score": -6.62
     },
     {
      "name": "Pelle Larsson",
@@ -3327,7 +3467,7 @@
       "TO": 1,
       "DD": 0
      },
-     "score": -7.32
+     "score": -7.08
     },
     {
      "name": "Jalen Suggs",
@@ -3347,7 +3487,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -7.67
+     "score": -7.43
     }
    ],
    "benched": [
@@ -3402,7 +3542,7 @@
       "TO": 23,
       "DD": 4
      },
-     "score": 11.76
+     "score": 10.55
     },
     {
      "name": "Trae Young",
@@ -3422,7 +3562,27 @@
       "TO": 7,
       "DD": 3
      },
-     "score": 7.93
+     "score": 6.96
+    },
+    {
+     "name": "Darius Acuff Jr.",
+     "nba_team": "SAC",
+     "games": 5,
+     "line": {
+      "FGM/A": "52/122",
+      "FG%": 0.426,
+      "FTM/A": "19/20",
+      "FT%": 0.95,
+      "3PTM": 19,
+      "PTS": 142,
+      "REB": 21,
+      "AST": 28,
+      "ST": 6,
+      "BLK": 3,
+      "TO": 11,
+      "DD": 0
+     },
+     "score": 5.24
     },
     {
      "name": "Mikal Bridges",
@@ -3442,7 +3602,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": 4.05
+     "score": 3.4
     },
     {
      "name": "Keyonte George",
@@ -3462,27 +3622,7 @@
       "TO": 21,
       "DD": 1
      },
-     "score": 3.12
-    },
-    {
-     "name": "Darius Acuff Jr.",
-     "nba_team": "SAC",
-     "games": 4,
-     "line": {
-      "FGM/A": "41/99",
-      "FG%": 0.414,
-      "FTM/A": "12/12",
-      "FT%": 1.0,
-      "3PTM": 12,
-      "PTS": 106,
-      "REB": 16,
-      "AST": 23,
-      "ST": 4,
-      "BLK": 3,
-      "TO": 8,
-      "DD": 0
-     },
-     "score": 2.25
+     "score": 2.58
     },
     {
      "name": "Davion Mitchell",
@@ -3502,27 +3642,47 @@
       "TO": 12,
       "DD": 1
      },
-     "score": 1.92
+     "score": 1.38
     },
     {
      "name": "Saddiq Bey",
      "nba_team": "NOP",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "16/43",
-      "FG%": 0.372,
-      "FTM/A": "8/9",
-      "FT%": 0.889,
-      "3PTM": 10,
-      "PTS": 50,
-      "REB": 15,
-      "AST": 9,
+      "FGM/A": "17/46",
+      "FG%": 0.37,
+      "FTM/A": "12/13",
+      "FT%": 0.923,
+      "3PTM": 11,
+      "PTS": 57,
+      "REB": 18,
+      "AST": 11,
       "ST": 6,
       "BLK": 2,
       "TO": 5,
       "DD": 0
      },
-     "score": -0.79
+     "score": 0.03
+    },
+    {
+     "name": "Daniss Jenkins",
+     "nba_team": "DET",
+     "games": 4,
+     "line": {
+      "FGM/A": "22/50",
+      "FG%": 0.44,
+      "FTM/A": "18/19",
+      "FT%": 0.947,
+      "3PTM": 11,
+      "PTS": 73,
+      "REB": 11,
+      "AST": 13,
+      "ST": 4,
+      "BLK": 1,
+      "TO": 7,
+      "DD": 0
+     },
+     "score": -0.04
     },
     {
      "name": "Charles Bassey",
@@ -3542,27 +3702,7 @@
       "TO": 6,
       "DD": 1
      },
-     "score": -1.98
-    },
-    {
-     "name": "Daniss Jenkins",
-     "nba_team": "DET",
-     "games": 3,
-     "line": {
-      "FGM/A": "16/37",
-      "FG%": 0.432,
-      "FTM/A": "12/13",
-      "FT%": 0.923,
-      "3PTM": 6,
-      "PTS": 50,
-      "REB": 9,
-      "AST": 9,
-      "ST": 3,
-      "BLK": 1,
-      "TO": 5,
-      "DD": 0
-     },
-     "score": -2.44
+     "score": -2.16
     },
     {
      "name": "Neemias Queta",
@@ -3582,7 +3722,7 @@
       "TO": 12,
       "DD": 0
      },
-     "score": -4.19
+     "score": -4.24
     },
     {
      "name": "Paul Reed",
@@ -3602,7 +3742,7 @@
       "TO": 0,
       "DD": 0
      },
-     "score": -4.71
+     "score": -4.66
     }
    ],
    "benched": [
@@ -3640,44 +3780,44 @@
    },
    "players": [
     {
-     "name": "Zion Williamson",
-     "nba_team": "NOP",
-     "games": 4,
-     "line": {
-      "FGM/A": "42/66",
-      "FG%": 0.636,
-      "FTM/A": "23/35",
-      "FT%": 0.657,
-      "3PTM": 5,
-      "PTS": 112,
-      "REB": 31,
-      "AST": 19,
-      "ST": 7,
-      "BLK": 7,
-      "TO": 10,
-      "DD": 1
-     },
-     "score": 6.2
-    },
-    {
      "name": "Scottie Barnes",
      "nba_team": "TOR",
-     "games": 3,
+     "games": 4,
      "line": {
-      "FGM/A": "52/95",
-      "FG%": 0.547,
-      "FTM/A": "13/18",
-      "FT%": 0.722,
+      "FGM/A": "61/117",
+      "FG%": 0.521,
+      "FTM/A": "19/25",
+      "FT%": 0.76,
       "3PTM": 3,
-      "PTS": 120,
-      "REB": 17,
-      "AST": 27,
-      "ST": 6,
+      "PTS": 144,
+      "REB": 31,
+      "AST": 33,
+      "ST": 8,
       "BLK": 4,
-      "TO": 10,
+      "TO": 12,
+      "DD": 2
+     },
+     "score": 7.36
+    },
+    {
+     "name": "Zion Williamson",
+     "nba_team": "NOP",
+     "games": 5,
+     "line": {
+      "FGM/A": "53/85",
+      "FG%": 0.624,
+      "FTM/A": "24/37",
+      "FT%": 0.649,
+      "3PTM": 5,
+      "PTS": 135,
+      "REB": 34,
+      "AST": 22,
+      "ST": 7,
+      "BLK": 10,
+      "TO": 14,
       "DD": 1
      },
-     "score": 4.75
+     "score": 7.03
     },
     {
      "name": "Daniel Gafford",
@@ -3697,27 +3837,27 @@
       "TO": 6,
       "DD": 1
      },
-     "score": 4.32
+     "score": 3.67
     },
     {
      "name": "Brandon Ingram",
      "nba_team": "LAC",
-     "games": 3,
+     "games": 4,
      "line": {
-      "FGM/A": "23/47",
-      "FG%": 0.489,
-      "FTM/A": "17/19",
-      "FT%": 0.895,
-      "3PTM": 8,
-      "PTS": 71,
-      "REB": 14,
-      "AST": 21,
+      "FGM/A": "31/66",
+      "FG%": 0.47,
+      "FTM/A": "22/25",
+      "FT%": 0.88,
+      "3PTM": 9,
+      "PTS": 93,
+      "REB": 20,
+      "AST": 27,
       "ST": 4,
-      "BLK": 4,
-      "TO": 13,
+      "BLK": 5,
+      "TO": 16,
       "DD": 0
      },
-     "score": 0.83
+     "score": 1.91
     },
     {
      "name": "De'Aaron Fox",
@@ -3737,7 +3877,7 @@
       "TO": 8,
       "DD": 1
      },
-     "score": 0.79
+     "score": 0.32
     },
     {
      "name": "Quentin Grimes",
@@ -3757,47 +3897,47 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -3.09
+     "score": -3.23
     },
     {
      "name": "Domantas Sabonis",
      "nba_team": "SAC",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "15/29",
-      "FG%": 0.517,
+      "FGM/A": "18/36",
+      "FG%": 0.5,
       "FTM/A": "10/17",
       "FT%": 0.588,
       "3PTM": 0,
-      "PTS": 40,
-      "REB": 44,
-      "AST": 13,
+      "PTS": 46,
+      "REB": 51,
+      "AST": 14,
       "ST": 0,
-      "BLK": 1,
-      "TO": 13,
+      "BLK": 3,
+      "TO": 15,
       "DD": 1
      },
-     "score": -4.22
+     "score": -3.27
     },
     {
      "name": "Jalen Green",
      "nba_team": "PHX",
-     "games": 3,
+     "games": 4,
      "line": {
-      "FGM/A": "17/39",
-      "FG%": 0.436,
-      "FTM/A": "5/9",
-      "FT%": 0.556,
+      "FGM/A": "19/50",
+      "FG%": 0.38,
+      "FTM/A": "5/10",
+      "FT%": 0.5,
       "3PTM": 5,
-      "PTS": 44,
-      "REB": 11,
-      "AST": 10,
-      "ST": 3,
-      "BLK": 0,
-      "TO": 6,
+      "PTS": 48,
+      "REB": 14,
+      "AST": 12,
+      "ST": 5,
+      "BLK": 1,
+      "TO": 8,
       "DD": 0
      },
-     "score": -4.93
+     "score": -4.82
     },
     {
      "name": "Damian Lillard",
@@ -3868,9 +4008,9 @@
    "team_id": 10,
    "manager": null,
    "adds": {
-    "week": 2,
+    "week": 3,
     "week_limit": 4,
-    "season": 25,
+    "season": 26,
     "season_limit": 100
    },
    "players": [
@@ -3892,7 +4032,47 @@
       "TO": 8,
       "DD": 2
      },
-     "score": 5.79
+     "score": 5.05
+    },
+    {
+     "name": "Ivica Zubac",
+     "nba_team": "IND",
+     "games": 5,
+     "line": {
+      "FGM/A": "29/43",
+      "FG%": 0.674,
+      "FTM/A": "17/20",
+      "FT%": 0.85,
+      "3PTM": 0,
+      "PTS": 75,
+      "REB": 55,
+      "AST": 11,
+      "ST": 1,
+      "BLK": 1,
+      "TO": 10,
+      "DD": 3
+     },
+     "score": 3.81
+    },
+    {
+     "name": "Derik Queen",
+     "nba_team": "NOP",
+     "games": 5,
+     "line": {
+      "FGM/A": "18/32",
+      "FG%": 0.562,
+      "FTM/A": "17/20",
+      "FT%": 0.85,
+      "3PTM": 1,
+      "PTS": 54,
+      "REB": 33,
+      "AST": 12,
+      "ST": 5,
+      "BLK": 8,
+      "TO": 11,
+      "DD": 2
+     },
+     "score": 3.57
     },
     {
      "name": "Ace Bailey",
@@ -3912,7 +4092,7 @@
       "TO": 9,
       "DD": 0
      },
-     "score": 3.65
+     "score": 3.1
     },
     {
      "name": "Toumani Camara",
@@ -3932,47 +4112,27 @@
       "TO": 8,
       "DD": 0
      },
-     "score": 3.14
+     "score": 2.58
     },
     {
-     "name": "Derik Queen",
-     "nba_team": "NOP",
-     "games": 4,
+     "name": "Amen Thompson",
+     "nba_team": "HOU",
+     "games": 5,
      "line": {
-      "FGM/A": "14/26",
-      "FG%": 0.538,
-      "FTM/A": "11/12",
-      "FT%": 0.917,
-      "3PTM": 1,
-      "PTS": 40,
-      "REB": 23,
-      "AST": 7,
-      "ST": 4,
-      "BLK": 6,
-      "TO": 9,
-      "DD": 1
-     },
-     "score": 0.54
-    },
-    {
-     "name": "Ivica Zubac",
-     "nba_team": "IND",
-     "games": 4,
-     "line": {
-      "FGM/A": "16/23",
-      "FG%": 0.696,
-      "FTM/A": "15/18",
-      "FT%": 0.833,
-      "3PTM": 0,
-      "PTS": 47,
-      "REB": 39,
-      "AST": 8,
-      "ST": 1,
+      "FGM/A": "37/60",
+      "FG%": 0.617,
+      "FTM/A": "15/21",
+      "FT%": 0.714,
+      "3PTM": 5,
+      "PTS": 94,
+      "REB": 30,
+      "AST": 9,
+      "ST": 5,
       "BLK": 1,
-      "TO": 9,
-      "DD": 2
+      "TO": 6,
+      "DD": 0
      },
-     "score": 0.19
+     "score": 1.42
     },
     {
      "name": "Tyrese Haliburton",
@@ -3992,7 +4152,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -0.34
+     "score": -0.63
     },
     {
      "name": "Ryan Rollins",
@@ -4012,7 +4172,7 @@
       "TO": 9,
       "DD": 0
      },
-     "score": -1.22
+     "score": -1.47
     },
     {
      "name": "Khaman Maluach",
@@ -4032,47 +4192,27 @@
       "TO": 2,
       "DD": 1
      },
-     "score": -1.54
-    },
-    {
-     "name": "Amen Thompson",
-     "nba_team": "HOU",
-     "games": 4,
-     "line": {
-      "FGM/A": "24/41",
-      "FG%": 0.585,
-      "FTM/A": "12/18",
-      "FT%": 0.667,
-      "3PTM": 3,
-      "PTS": 63,
-      "REB": 23,
-      "AST": 8,
-      "ST": 5,
-      "BLK": 0,
-      "TO": 6,
-      "DD": 0
-     },
-     "score": -1.8
+     "score": -1.77
     },
     {
      "name": "Alex Caruso",
      "nba_team": "OKC",
-     "games": 2,
+     "games": 3,
      "line": {
-      "FGM/A": "5/12",
-      "FG%": 0.417,
-      "FTM/A": "2/2",
-      "FT%": 1.0,
-      "3PTM": 2,
-      "PTS": 14,
-      "REB": 6,
-      "AST": 7,
-      "ST": 1,
+      "FGM/A": "7/20",
+      "FG%": 0.35,
+      "FTM/A": "8/10",
+      "FT%": 0.8,
+      "3PTM": 3,
+      "PTS": 25,
+      "REB": 13,
+      "AST": 11,
+      "ST": 2,
       "BLK": 1,
-      "TO": 7,
+      "TO": 8,
       "DD": 0
      },
-     "score": -6.32
+     "score": -5.21
     },
     {
      "name": "Jaime Jaquez Jr.",
@@ -4092,7 +4232,7 @@
       "TO": 0,
       "DD": 0
      },
-     "score": -7.53
+     "score": -7.3
     }
    ],
    "benched": [
@@ -4132,22 +4272,22 @@
     {
      "name": "Derrick White",
      "nba_team": "BOS",
-     "games": 5,
+     "games": 6,
      "line": {
-      "FGM/A": "25/57",
-      "FG%": 0.439,
-      "FTM/A": "13/15",
-      "FT%": 0.867,
-      "3PTM": 14,
-      "PTS": 77,
+      "FGM/A": "33/75",
+      "FG%": 0.44,
+      "FTM/A": "16/18",
+      "FT%": 0.889,
+      "3PTM": 17,
+      "PTS": 99,
       "REB": 14,
-      "AST": 27,
-      "ST": 6,
+      "AST": 31,
+      "ST": 7,
       "BLK": 3,
-      "TO": 4,
+      "TO": 6,
       "DD": 0
      },
-     "score": 3.93
+     "score": 4.96
     },
     {
      "name": "Bones Hyland",
@@ -4167,7 +4307,27 @@
       "TO": 12,
       "DD": 0
      },
-     "score": 3.29
+     "score": 2.77
+    },
+    {
+     "name": "Julius Randle",
+     "nba_team": "BKN",
+     "games": 5,
+     "line": {
+      "FGM/A": "39/83",
+      "FG%": 0.47,
+      "FTM/A": "33/37",
+      "FT%": 0.892,
+      "3PTM": 9,
+      "PTS": 120,
+      "REB": 32,
+      "AST": 23,
+      "ST": 8,
+      "BLK": 0,
+      "TO": 19,
+      "DD": 0
+     },
+     "score": 2.67
     },
     {
      "name": "Miles Bridges",
@@ -4187,7 +4347,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": 3.07
+     "score": 2.6
     },
     {
      "name": "Giannis Antetokounmpo",
@@ -4207,27 +4367,27 @@
       "TO": 13,
       "DD": 2
      },
-     "score": 1.99
+     "score": 1.28
     },
     {
-     "name": "Julius Randle",
-     "nba_team": "BKN",
-     "games": 4,
+     "name": "Jeremiah Fears",
+     "nba_team": "NOP",
+     "games": 5,
      "line": {
-      "FGM/A": "31/71",
-      "FG%": 0.437,
-      "FTM/A": "25/27",
-      "FT%": 0.926,
-      "3PTM": 7,
-      "PTS": 94,
-      "REB": 24,
-      "AST": 19,
-      "ST": 8,
-      "BLK": 0,
-      "TO": 13,
-      "DD": 0
+      "FGM/A": "23/68",
+      "FG%": 0.338,
+      "FTM/A": "21/24",
+      "FT%": 0.875,
+      "3PTM": 4,
+      "PTS": 71,
+      "REB": 21,
+      "AST": 25,
+      "ST": 2,
+      "BLK": 5,
+      "TO": 7,
+      "DD": 1
      },
-     "score": 1.65
+     "score": 0.15
     },
     {
      "name": "Jusuf Nurkić",
@@ -4247,7 +4407,7 @@
       "TO": 18,
       "DD": 1
      },
-     "score": 0.33
+     "score": -0.03
     },
     {
      "name": "Grayson Allen",
@@ -4267,7 +4427,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -0.89
+     "score": -1.15
     },
     {
      "name": "Rudy Gobert",
@@ -4287,47 +4447,27 @@
       "TO": 3,
       "DD": 2
      },
-     "score": -0.96
-    },
-    {
-     "name": "Jeremiah Fears",
-     "nba_team": "NOP",
-     "games": 4,
-     "line": {
-      "FGM/A": "20/59",
-      "FG%": 0.339,
-      "FTM/A": "17/20",
-      "FT%": 0.85,
-      "3PTM": 2,
-      "PTS": 59,
-      "REB": 16,
-      "AST": 21,
-      "ST": 2,
-      "BLK": 4,
-      "TO": 5,
-      "DD": 1
-     },
-     "score": -0.99
+     "score": -1.41
     },
     {
      "name": "Josh Giddey",
      "nba_team": "CHI",
-     "games": 3,
+     "games": 4,
      "line": {
-      "FGM/A": "14/35",
-      "FG%": 0.4,
-      "FTM/A": "3/5",
-      "FT%": 0.6,
-      "3PTM": 5,
-      "PTS": 36,
-      "REB": 19,
-      "AST": 21,
+      "FGM/A": "17/45",
+      "FG%": 0.378,
+      "FTM/A": "5/7",
+      "FT%": 0.714,
+      "3PTM": 6,
+      "PTS": 45,
+      "REB": 22,
+      "AST": 32,
       "ST": 2,
       "BLK": 3,
-      "TO": 8,
+      "TO": 11,
       "DD": 0
      },
-     "score": -2.71
+     "score": -2.03
     }
    ],
    "benched": [
@@ -4349,6 +4489,25 @@
       "TO": 2,
       "DD": 0
      }
+    },
+    {
+     "name": "Zach LaVine",
+     "nba_team": "SAC",
+     "games": 1,
+     "line": {
+      "FGM/A": "6/12",
+      "FG%": 0.5,
+      "FTM/A": "5/7",
+      "FT%": 0.714,
+      "3PTM": 3,
+      "PTS": 20,
+      "REB": 8,
+      "AST": 3,
+      "ST": 1,
+      "BLK": 1,
+      "TO": 2,
+      "DD": 0
+     }
     }
    ]
   },
@@ -4367,22 +4526,22 @@
     {
      "name": "Shai Gilgeous-Alexander",
      "nba_team": "OKC",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "39/97",
-      "FG%": 0.402,
-      "FTM/A": "26/27",
-      "FT%": 0.963,
+      "FGM/A": "52/116",
+      "FG%": 0.448,
+      "FTM/A": "32/34",
+      "FT%": 0.941,
       "3PTM": 8,
-      "PTS": 112,
-      "REB": 27,
-      "AST": 29,
-      "ST": 4,
+      "PTS": 144,
+      "REB": 28,
+      "AST": 33,
+      "ST": 6,
       "BLK": 2,
-      "TO": 6,
+      "TO": 8,
       "DD": 1
      },
-     "score": 4.93
+     "score": 7.02
     },
     {
      "name": "Bam Adebayo",
@@ -4402,7 +4561,47 @@
       "TO": 6,
       "DD": 3
      },
-     "score": 4.69
+     "score": 3.9
+    },
+    {
+     "name": "Kelly Oubre Jr.",
+     "nba_team": "IND",
+     "games": 5,
+     "line": {
+      "FGM/A": "22/48",
+      "FG%": 0.458,
+      "FTM/A": "13/17",
+      "FT%": 0.765,
+      "3PTM": 12,
+      "PTS": 69,
+      "REB": 23,
+      "AST": 7,
+      "ST": 8,
+      "BLK": 5,
+      "TO": 4,
+      "DD": 0
+     },
+     "score": 2.6
+    },
+    {
+     "name": "Immanuel Quickley",
+     "nba_team": "TOR",
+     "games": 4,
+     "line": {
+      "FGM/A": "17/50",
+      "FG%": 0.34,
+      "FTM/A": "9/9",
+      "FT%": 1.0,
+      "3PTM": 8,
+      "PTS": 51,
+      "REB": 19,
+      "AST": 41,
+      "ST": 2,
+      "BLK": 0,
+      "TO": 7,
+      "DD": 2
+     },
+     "score": 1.14
     },
     {
      "name": "Desmond Bane",
@@ -4422,27 +4621,27 @@
       "TO": 9,
       "DD": 0
      },
-     "score": 1.38
+     "score": 1.0
     },
     {
-     "name": "Kelly Oubre Jr.",
-     "nba_team": "IND",
-     "games": 4,
+     "name": "Brook Lopez",
+     "nba_team": "LAC",
+     "games": 5,
      "line": {
-      "FGM/A": "20/37",
-      "FG%": 0.541,
-      "FTM/A": "11/15",
-      "FT%": 0.733,
-      "3PTM": 10,
-      "PTS": 61,
-      "REB": 19,
-      "AST": 5,
-      "ST": 6,
-      "BLK": 2,
-      "TO": 3,
-      "DD": 0
+      "FGM/A": "12/34",
+      "FG%": 0.353,
+      "FTM/A": "10/12",
+      "FT%": 0.833,
+      "3PTM": 6,
+      "PTS": 40,
+      "REB": 26,
+      "AST": 8,
+      "ST": 5,
+      "BLK": 4,
+      "TO": 5,
+      "DD": 1
      },
-     "score": 0.78
+     "score": -0.05
     },
     {
      "name": "Isaiah Hartenstein",
@@ -4462,27 +4661,7 @@
       "TO": 9,
       "DD": 1
      },
-     "score": -0.04
-    },
-    {
-     "name": "Brook Lopez",
-     "nba_team": "LAC",
-     "games": 4,
-     "line": {
-      "FGM/A": "12/32",
-      "FG%": 0.375,
-      "FTM/A": "10/12",
-      "FT%": 0.833,
-      "3PTM": 6,
-      "PTS": 40,
-      "REB": 24,
-      "AST": 6,
-      "ST": 4,
-      "BLK": 4,
-      "TO": 5,
-      "DD": 1
-     },
-     "score": -0.19
+     "score": -0.35
     },
     {
      "name": "Devin Booker",
@@ -4502,67 +4681,47 @@
       "TO": 15,
       "DD": 0
      },
-     "score": -1.16
-    },
-    {
-     "name": "Immanuel Quickley",
-     "nba_team": "TOR",
-     "games": 3,
-     "line": {
-      "FGM/A": "14/39",
-      "FG%": 0.359,
-      "FTM/A": "4/4",
-      "FT%": 1.0,
-      "3PTM": 7,
-      "PTS": 39,
-      "REB": 14,
-      "AST": 30,
-      "ST": 2,
-      "BLK": 0,
-      "TO": 6,
-      "DD": 1
-     },
-     "score": -1.2
+     "score": -1.51
     },
     {
      "name": "Rui Hachimura",
      "nba_team": "LAC",
-     "games": 2,
+     "games": 3,
      "line": {
-      "FGM/A": "10/20",
-      "FG%": 0.5,
+      "FGM/A": "16/31",
+      "FG%": 0.516,
       "FTM/A": "0/0",
       "FT%": null,
-      "3PTM": 4,
-      "PTS": 24,
-      "REB": 4,
-      "AST": 1,
-      "ST": 3,
-      "BLK": 1,
-      "TO": 0,
+      "3PTM": 6,
+      "PTS": 38,
+      "REB": 12,
+      "AST": 2,
+      "ST": 4,
+      "BLK": 2,
+      "TO": 1,
       "DD": 0
      },
-     "score": -4.08
+     "score": -1.92
     },
     {
      "name": "Ja'Kobe Walter",
      "nba_team": "TOR",
-     "games": 2,
+     "games": 3,
      "line": {
-      "FGM/A": "6/12",
-      "FG%": 0.5,
-      "FTM/A": "3/4",
-      "FT%": 0.75,
-      "3PTM": 2,
-      "PTS": 17,
-      "REB": 6,
-      "AST": 2,
+      "FGM/A": "12/21",
+      "FG%": 0.571,
+      "FTM/A": "9/11",
+      "FT%": 0.818,
+      "3PTM": 5,
+      "PTS": 38,
+      "REB": 12,
+      "AST": 3,
       "ST": 3,
       "BLK": 0,
-      "TO": 3,
+      "TO": 4,
       "DD": 0
      },
-     "score": -5.59
+     "score": -3.4
     }
    ],
    "benched": [
@@ -4655,27 +4814,27 @@
       "TO": 16,
       "DD": 2
      },
-     "score": 9.74
+     "score": 8.72
     },
     {
      "name": "Ausar Thompson",
      "nba_team": "DET",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "19/33",
-      "FG%": 0.576,
-      "FTM/A": "13/17",
-      "FT%": 0.765,
+      "FGM/A": "23/43",
+      "FG%": 0.535,
+      "FTM/A": "14/19",
+      "FT%": 0.737,
       "3PTM": 0,
-      "PTS": 51,
-      "REB": 31,
-      "AST": 29,
+      "PTS": 60,
+      "REB": 39,
+      "AST": 31,
       "ST": 5,
-      "BLK": 6,
-      "TO": 5,
+      "BLK": 11,
+      "TO": 9,
       "DD": 2
      },
-     "score": 5.37
+     "score": 6.33
     },
     {
      "name": "Yaxel Lendeborg",
@@ -4695,7 +4854,27 @@
       "TO": 14,
       "DD": 0
      },
-     "score": 1.03
+     "score": 0.59
+    },
+    {
+     "name": "Aday Mara",
+     "nba_team": "OKC",
+     "games": 4,
+     "line": {
+      "FGM/A": "19/36",
+      "FG%": 0.528,
+      "FTM/A": "15/29",
+      "FT%": 0.517,
+      "3PTM": 0,
+      "PTS": 53,
+      "REB": 46,
+      "AST": 9,
+      "ST": 2,
+      "BLK": 6,
+      "TO": 5,
+      "DD": 3
+     },
+     "score": 0.15
     },
     {
      "name": "Tyler Herro",
@@ -4715,7 +4894,27 @@
       "TO": 18,
       "DD": 0
      },
-     "score": 0.45
+     "score": 0.08
+    },
+    {
+     "name": "Fred VanVleet",
+     "nba_team": "HOU",
+     "games": 4,
+     "line": {
+      "FGM/A": "8/28",
+      "FG%": 0.286,
+      "FTM/A": "7/9",
+      "FT%": 0.778,
+      "3PTM": 6,
+      "PTS": 29,
+      "REB": 7,
+      "AST": 31,
+      "ST": 8,
+      "BLK": 1,
+      "TO": 4,
+      "DD": 0
+     },
+     "score": -0.95
     },
     {
      "name": "Alex Sarr",
@@ -4735,67 +4934,27 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -0.8
-    },
-    {
-     "name": "Aday Mara",
-     "nba_team": "OKC",
-     "games": 3,
-     "line": {
-      "FGM/A": "14/27",
-      "FG%": 0.519,
-      "FTM/A": "8/17",
-      "FT%": 0.471,
-      "3PTM": 0,
-      "PTS": 36,
-      "REB": 34,
-      "AST": 5,
-      "ST": 2,
-      "BLK": 2,
-      "TO": 4,
-      "DD": 2
-     },
-     "score": -2.74
-    },
-    {
-     "name": "Fred VanVleet",
-     "nba_team": "HOU",
-     "games": 3,
-     "line": {
-      "FGM/A": "7/22",
-      "FG%": 0.318,
-      "FTM/A": "7/9",
-      "FT%": 0.778,
-      "3PTM": 5,
-      "PTS": 26,
-      "REB": 6,
-      "AST": 24,
-      "ST": 3,
-      "BLK": 1,
-      "TO": 3,
-      "DD": 0
-     },
-     "score": -2.93
+     "score": -1.13
     },
     {
      "name": "Danny Wolf",
      "nba_team": "BKN",
-     "games": 1,
+     "games": 2,
      "line": {
-      "FGM/A": "8/12",
-      "FG%": 0.667,
+      "FGM/A": "11/20",
+      "FG%": 0.55,
       "FTM/A": "0/0",
       "FT%": null,
-      "3PTM": 6,
-      "PTS": 22,
-      "REB": 10,
-      "AST": 4,
+      "3PTM": 8,
+      "PTS": 30,
+      "REB": 16,
+      "AST": 8,
       "ST": 0,
       "BLK": 0,
-      "TO": 2,
+      "TO": 5,
       "DD": 1
      },
-     "score": -3.51
+     "score": -2.94
     },
     {
      "name": "Jrue Holiday",
@@ -4815,7 +4974,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -6.59
+     "score": -6.44
     },
     {
      "name": "Norman Powell",
@@ -4835,7 +4994,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -7.11
+     "score": -6.9
     },
     {
      "name": "Kevin Porter Jr.",
@@ -4855,7 +5014,7 @@
       "TO": 1,
       "DD": 0
      },
-     "score": -7.3
+     "score": -7.1
     },
     {
      "name": "Lauri Markkanen",
@@ -4875,7 +5034,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -7.37
+     "score": -7.14
     }
    ],
    "benched": [
@@ -4934,42 +5093,42 @@
     {
      "name": "Victor Wembanyama",
      "nba_team": "SAS",
-     "games": 3,
+     "games": 4,
      "line": {
-      "FGM/A": "35/64",
-      "FG%": 0.547,
-      "FTM/A": "29/34",
-      "FT%": 0.853,
-      "3PTM": 10,
-      "PTS": 109,
-      "REB": 31,
-      "AST": 8,
-      "ST": 3,
-      "BLK": 7,
-      "TO": 8,
-      "DD": 2
+      "FGM/A": "53/99",
+      "FG%": 0.535,
+      "FTM/A": "37/43",
+      "FT%": 0.86,
+      "3PTM": 12,
+      "PTS": 155,
+      "REB": 46,
+      "AST": 16,
+      "ST": 6,
+      "BLK": 10,
+      "TO": 10,
+      "DD": 3
      },
-     "score": 7.44
+     "score": 13.52
     },
     {
      "name": "Michael Porter Jr.",
      "nba_team": "BKN",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "38/70",
-      "FG%": 0.543,
-      "FTM/A": "5/6",
-      "FT%": 0.833,
-      "3PTM": 20,
-      "PTS": 101,
-      "REB": 33,
-      "AST": 10,
-      "ST": 4,
+      "FGM/A": "48/87",
+      "FG%": 0.552,
+      "FTM/A": "10/13",
+      "FT%": 0.769,
+      "3PTM": 23,
+      "PTS": 129,
+      "REB": 40,
+      "AST": 11,
+      "ST": 5,
       "BLK": 1,
-      "TO": 8,
+      "TO": 9,
       "DD": 1
      },
-     "score": 5.29
+     "score": 6.96
     },
     {
      "name": "Jaxson Hayes",
@@ -4989,7 +5148,27 @@
       "TO": 6,
       "DD": 1
      },
-     "score": 3.77
+     "score": 3.14
+    },
+    {
+     "name": "Ajay Mitchell",
+     "nba_team": "OKC",
+     "games": 5,
+     "line": {
+      "FGM/A": "32/69",
+      "FG%": 0.464,
+      "FTM/A": "16/17",
+      "FT%": 0.941,
+      "3PTM": 5,
+      "PTS": 85,
+      "REB": 18,
+      "AST": 24,
+      "ST": 6,
+      "BLK": 2,
+      "TO": 10,
+      "DD": 0
+     },
+     "score": 1.31
     },
     {
      "name": "Jaden McDaniels",
@@ -5009,7 +5188,7 @@
       "TO": 12,
       "DD": 1
      },
-     "score": 0.68
+     "score": 0.33
     },
     {
      "name": "Scoot Henderson",
@@ -5029,7 +5208,7 @@
       "TO": 10,
       "DD": 0
      },
-     "score": 0.64
+     "score": 0.29
     },
     {
      "name": "Austin Reaves",
@@ -5049,47 +5228,7 @@
       "TO": 8,
       "DD": 0
      },
-     "score": 0.26
-    },
-    {
-     "name": "Ajay Mitchell",
-     "nba_team": "OKC",
-     "games": 4,
-     "line": {
-      "FGM/A": "27/55",
-      "FG%": 0.491,
-      "FTM/A": "13/13",
-      "FT%": 1.0,
-      "3PTM": 4,
-      "PTS": 71,
-      "REB": 13,
-      "AST": 21,
-      "ST": 4,
-      "BLK": 1,
-      "TO": 9,
-      "DD": 0
-     },
-     "score": -0.05
-    },
-    {
-     "name": "Brandon Miller",
-     "nba_team": "CHA",
-     "games": 5,
-     "line": {
-      "FGM/A": "31/80",
-      "FG%": 0.388,
-      "FTM/A": "15/19",
-      "FT%": 0.789,
-      "3PTM": 13,
-      "PTS": 90,
-      "REB": 24,
-      "AST": 15,
-      "ST": 4,
-      "BLK": 4,
-      "TO": 12,
-      "DD": 0
-     },
-     "score": -0.06
+     "score": -0.1
     },
     {
      "name": "Cameron Johnson",
@@ -5109,27 +5248,47 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -0.12
+     "score": -0.43
+    },
+    {
+     "name": "Brandon Miller",
+     "nba_team": "CHA",
+     "games": 5,
+     "line": {
+      "FGM/A": "31/80",
+      "FG%": 0.388,
+      "FTM/A": "15/19",
+      "FT%": 0.789,
+      "3PTM": 13,
+      "PTS": 90,
+      "REB": 24,
+      "AST": 15,
+      "ST": 4,
+      "BLK": 4,
+      "TO": 12,
+      "DD": 0
+     },
+     "score": -0.45
     },
     {
      "name": "Tre Jones",
      "nba_team": "CHI",
-     "games": 3,
+     "games": 4,
      "line": {
-      "FGM/A": "15/33",
-      "FG%": 0.455,
-      "FTM/A": "9/12",
-      "FT%": 0.75,
+      "FGM/A": "19/40",
+      "FG%": 0.475,
+      "FTM/A": "12/15",
+      "FT%": 0.8,
       "3PTM": 1,
-      "PTS": 40,
+      "PTS": 51,
       "REB": 12,
-      "AST": 8,
-      "ST": 5,
+      "AST": 13,
+      "ST": 6,
       "BLK": 0,
-      "TO": 2,
+      "TO": 7,
       "DD": 0
      },
-     "score": -3.38
+     "score": -2.88
     },
     {
      "name": "Zaccharie Risacher",
@@ -5149,7 +5308,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -6.55
+     "score": -6.39
     },
     {
      "name": "Myles Turner",
@@ -5243,27 +5402,27 @@
       "TO": 5,
       "DD": 1
      },
-     "score": 7.11
+     "score": 6.27
     },
     {
      "name": "Matas Buzelis",
      "nba_team": "CHI",
-     "games": 4,
+     "games": 5,
      "line": {
-      "FGM/A": "19/45",
-      "FG%": 0.422,
-      "FTM/A": "14/14",
+      "FGM/A": "26/60",
+      "FG%": 0.433,
+      "FTM/A": "15/15",
       "FT%": 1.0,
-      "3PTM": 8,
-      "PTS": 60,
-      "REB": 15,
-      "AST": 14,
+      "3PTM": 11,
+      "PTS": 78,
+      "REB": 23,
+      "AST": 16,
       "ST": 0,
-      "BLK": 7,
-      "TO": 5,
+      "BLK": 9,
+      "TO": 9,
       "DD": 0
      },
-     "score": 1.03
+     "score": 2.44
     },
     {
      "name": "Payton Pritchard",
@@ -5283,7 +5442,7 @@
       "TO": 9,
       "DD": 0
      },
-     "score": -0.52
+     "score": -0.81
     },
     {
      "name": "Kyrie Irving",
@@ -5303,7 +5462,27 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -0.9
+     "score": -1.23
+    },
+    {
+     "name": "Trey Murphy III",
+     "nba_team": "NOP",
+     "games": 4,
+     "line": {
+      "FGM/A": "19/49",
+      "FG%": 0.388,
+      "FTM/A": "18/21",
+      "FT%": 0.857,
+      "3PTM": 11,
+      "PTS": 67,
+      "REB": 17,
+      "AST": 10,
+      "ST": 6,
+      "BLK": 1,
+      "TO": 10,
+      "DD": 0
+     },
+     "score": -1.24
     },
     {
      "name": "Peyton Watson",
@@ -5323,7 +5502,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": -1.36
+     "score": -1.61
     },
     {
      "name": "Aaron Wiggins",
@@ -5343,27 +5522,27 @@
       "TO": 7,
       "DD": 0
      },
-     "score": -1.51
+     "score": -1.74
     },
     {
-     "name": "Trey Murphy III",
-     "nba_team": "NOP",
-     "games": 3,
+     "name": "Nic Claxton",
+     "nba_team": "CHI",
+     "games": 5,
      "line": {
-      "FGM/A": "16/40",
-      "FG%": 0.4,
-      "FTM/A": "14/17",
-      "FT%": 0.824,
-      "3PTM": 9,
-      "PTS": 55,
-      "REB": 13,
-      "AST": 7,
-      "ST": 6,
-      "BLK": 1,
-      "TO": 8,
+      "FGM/A": "13/22",
+      "FG%": 0.591,
+      "FTM/A": "13/17",
+      "FT%": 0.765,
+      "3PTM": 0,
+      "PTS": 39,
+      "REB": 22,
+      "AST": 5,
+      "ST": 2,
+      "BLK": 2,
+      "TO": 4,
       "DD": 0
      },
-     "score": -2.02
+     "score": -3.12
     },
     {
      "name": "Jaime Jaquez Jr.",
@@ -5383,7 +5562,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -3.45
+     "score": -3.52
     },
     {
      "name": "Klay Thompson",
@@ -5403,27 +5582,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -4.85
-    },
-    {
-     "name": "Nic Claxton",
-     "nba_team": "CHI",
-     "games": 4,
-     "line": {
-      "FGM/A": "7/16",
-      "FG%": 0.438,
-      "FTM/A": "10/13",
-      "FT%": 0.769,
-      "3PTM": 0,
-      "PTS": 24,
-      "REB": 17,
-      "AST": 5,
-      "ST": 1,
-      "BLK": 1,
-      "TO": 3,
-      "DD": 0
-     },
-     "score": -5.14
+     "score": -4.87
     },
     {
      "name": "Jamal Shead",
@@ -5443,7 +5602,7 @@
       "TO": 1,
       "DD": 0
      },
-     "score": -6.76
+     "score": -6.58
     },
     {
      "name": "De'Andre Hunter",
@@ -5463,7 +5622,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": -7.41
+     "score": -7.21
     },
     {
      "name": "Yves Missi",
@@ -5483,7 +5642,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -8.19
+     "score": -7.97
     }
    ],
    "benched": []
@@ -5509,11 +5668,33 @@
     "TO": 7,
     "DD": 5
    },
-   "score": 15.57,
+   "score": 13.94,
    "team": "Hanseong's Team"
   },
   {
    "id": "P2",
+   "name": "Victor Wembanyama",
+   "nba_team": "SAS",
+   "games": 4,
+   "line": {
+    "FGM/A": "53/99",
+    "FG%": 0.535,
+    "FTM/A": "37/43",
+    "FT%": 0.86,
+    "3PTM": 12,
+    "PTS": 155,
+    "REB": 46,
+    "AST": 16,
+    "ST": 6,
+    "BLK": 10,
+    "TO": 10,
+    "DD": 3
+   },
+   "score": 13.52,
+   "team": "Jaehun's Matchless Team"
+  },
+  {
+   "id": "P3",
    "name": "Nikola Jokić",
    "nba_team": "DEN",
    "games": 5,
@@ -5531,11 +5712,11 @@
     "TO": 23,
     "DD": 4
    },
-   "score": 11.76,
+   "score": 10.55,
    "team": "Team Jaewon"
   },
   {
-   "id": "P3",
+   "id": "P4",
    "name": "Cooper Flagg",
    "nba_team": "DAL",
    "games": 4,
@@ -5553,52 +5734,30 @@
     "TO": 16,
     "DD": 2
    },
-   "score": 9.74,
+   "score": 8.72,
    "team": "IN's WooSSa Team"
   },
   {
-   "id": "P4",
-   "name": "Kel'el Ware",
-   "nba_team": "MIL",
+   "id": "P5",
+   "name": "Jayson Tatum",
+   "nba_team": "BOS",
    "games": 5,
    "line": {
-    "FGM/A": "26/55",
-    "FG%": 0.473,
-    "FTM/A": "10/10",
-    "FT%": 1.0,
-    "3PTM": 6,
-    "PTS": 68,
-    "REB": 52,
-    "AST": 9,
-    "ST": 8,
-    "BLK": 7,
-    "TO": 2,
-    "DD": 2
-   },
-   "score": 9.01,
-   "team": "TheMan"
-  },
-  {
-   "id": "P5",
-   "name": "Karl-Anthony Towns",
-   "nba_team": "NYK",
-   "games": 4,
-   "line": {
-    "FGM/A": "33/57",
-    "FG%": 0.579,
-    "FTM/A": "19/21",
-    "FT%": 0.905,
-    "3PTM": 6,
-    "PTS": 91,
-    "REB": 51,
-    "AST": 16,
-    "ST": 3,
-    "BLK": 4,
-    "TO": 13,
+    "FGM/A": "42/98",
+    "FG%": 0.429,
+    "FTM/A": "33/41",
+    "FT%": 0.805,
+    "3PTM": 18,
+    "PTS": 135,
+    "REB": 40,
+    "AST": 37,
+    "ST": 6,
+    "BLK": 3,
+    "TO": 19,
     "DD": 4
    },
-   "score": 8.57,
-   "team": "Baesen"
+   "score": 8.46,
+   "team": "hyun's Team"
   }
  ],
  "lvp_candidates": [
@@ -5621,7 +5780,7 @@
     "TO": 4,
     "DD": 0
    },
-   "score": -6.81,
+   "score": -6.73,
    "team": "TheMan"
   },
   {
@@ -5643,55 +5802,33 @@
     "TO": 3,
     "DD": 0
    },
-   "score": -6.41,
+   "score": -6.26,
    "team": "TheMan"
   },
   {
    "id": "L3",
-   "name": "Nic Claxton",
-   "nba_team": "CHI",
-   "games": 4,
+   "name": "Alex Caruso",
+   "nba_team": "OKC",
+   "games": 3,
    "line": {
-    "FGM/A": "7/16",
-    "FG%": 0.438,
-    "FTM/A": "10/13",
-    "FT%": 0.769,
-    "3PTM": 0,
-    "PTS": 24,
-    "REB": 17,
-    "AST": 5,
-    "ST": 1,
+    "FGM/A": "7/20",
+    "FG%": 0.35,
+    "FTM/A": "8/10",
+    "FT%": 0.8,
+    "3PTM": 3,
+    "PTS": 25,
+    "REB": 13,
+    "AST": 11,
+    "ST": 2,
     "BLK": 1,
-    "TO": 3,
+    "TO": 8,
     "DD": 0
    },
-   "score": -5.14,
-   "team": "ALTMAN_CH"
+   "score": -5.21,
+   "team": "CHAN"
   },
   {
    "id": "L4",
-   "name": "Jalen Green",
-   "nba_team": "PHX",
-   "games": 3,
-   "line": {
-    "FGM/A": "17/39",
-    "FG%": 0.436,
-    "FTM/A": "5/9",
-    "FT%": 0.556,
-    "3PTM": 5,
-    "PTS": 44,
-    "REB": 11,
-    "AST": 10,
-    "ST": 3,
-    "BLK": 0,
-    "TO": 6,
-    "DD": 0
-   },
-   "score": -4.93,
-   "team": "YoungHun`s Team Bravo"
-  },
-  {
-   "id": "L5",
    "name": "Klay Thompson",
    "nba_team": "MIA",
    "games": 3,
@@ -5709,8 +5846,30 @@
     "TO": 4,
     "DD": 0
    },
-   "score": -4.85,
+   "score": -4.87,
    "team": "ALTMAN_CH"
+  },
+  {
+   "id": "L5",
+   "name": "Jalen Green",
+   "nba_team": "PHX",
+   "games": 4,
+   "line": {
+    "FGM/A": "19/50",
+    "FG%": 0.38,
+    "FTM/A": "5/10",
+    "FT%": 0.5,
+    "3PTM": 5,
+    "PTS": 48,
+    "REB": 14,
+    "AST": 12,
+    "ST": 5,
+    "BLK": 1,
+    "TO": 8,
+    "DD": 0
+   },
+   "score": -4.82,
+   "team": "YoungHun`s Team Bravo"
   }
  ],
  "transactions": [
@@ -6214,6 +6373,57 @@
      "to": "Waivers"
     }
    ]
+  },
+  {
+   "id": "X28",
+   "time_kst": "2026-12-13 19:32",
+   "type": "add/drop",
+   "moves": [
+    {
+     "player": "Goga Bitadze",
+     "action": "add",
+     "from": "FA",
+     "to": "Hewon the game"
+    },
+    {
+     "player": "Jordan Poole",
+     "action": "drop",
+     "from": "Hewon the game",
+     "to": "Waivers"
+    }
+   ]
+  },
+  {
+   "id": "X29",
+   "time_kst": "2026-12-13 19:46",
+   "type": "add/drop",
+   "moves": [
+    {
+     "player": "Tari Eason",
+     "action": "add",
+     "from": "FA",
+     "to": "CHAN"
+    },
+    {
+     "player": "Alex Caruso",
+     "action": "drop",
+     "from": "CHAN",
+     "to": "Waivers"
+    }
+   ]
+  },
+  {
+   "id": "X30",
+   "time_kst": "2026-12-13 19:59",
+   "type": "add",
+   "moves": [
+    {
+     "player": "Isaiah Stewart",
+     "action": "add",
+     "from": "FA",
+     "to": "TheMan"
+    }
+   ]
   }
  ],
  "lineup_changes": [
@@ -6594,24 +6804,103 @@
   {
    "id": "H1",
    "type": "blowout",
+   "winner": "TEAM G-JAY",
+   "loser": "TheMan",
+   "score": "8-2-0"
+  },
+  {
+   "id": "H2",
+   "type": "upset",
+   "winner": "Hewon the game",
+   "winner_prev_rank": 10,
+   "loser": "hyun's Team",
+   "loser_prev_rank": 1,
+   "score": "6-4-0"
+  },
+  {
+   "id": "H3",
+   "type": "tie",
+   "teams": [
+    "CHAN",
+    "Kharami"
+   ],
+   "score": "5-5-0"
+  },
+  {
+   "id": "H4",
+   "type": "blowout",
    "winner": "Jaehun's Matchless Team",
    "loser": "ALTMAN_CH",
    "score": "9-1-0"
   },
   {
-   "id": "H2",
+   "id": "H5",
+   "type": "streak",
+   "team": "ALTMAN_CH",
+   "kind": "loss",
+   "length": 5
+  },
+  {
+   "id": "H6",
+   "type": "streak",
+   "team": "Cho",
+   "kind": "loss",
+   "length": 6
+  },
+  {
+   "id": "H7",
+   "type": "streak",
+   "team": "Hanseong's Team",
+   "kind": "win",
+   "length": 4
+  },
+  {
+   "id": "H8",
+   "type": "streak",
+   "team": "Jaehun's Matchless Team",
+   "kind": "win",
+   "length": 3
+  },
+  {
+   "id": "H9",
+   "type": "streak",
+   "team": "SEOB's ME7O team",
+   "kind": "win",
+   "length": 3
+  },
+  {
+   "id": "H10",
+   "type": "streak",
+   "team": "YoungHun`s Team Bravo",
+   "kind": "loss",
+   "length": 3
+  },
+  {
+   "id": "H11",
+   "type": "adds_limit",
+   "team": "TheMan",
+   "adds": 4
+  },
+  {
+   "id": "H12",
    "type": "adds_limit",
    "team": "Hanseong's Team",
    "adds": 4
   },
   {
-   "id": "H3",
+   "id": "H13",
+   "type": "adds_limit",
+   "team": "Hewon the game",
+   "adds": 4
+  },
+  {
+   "id": "H14",
    "type": "adds_limit",
    "team": "hyun's Team",
    "adds": 4
   },
   {
-   "id": "H4",
+   "id": "H15",
    "type": "adds_limit",
    "team": "ALTMAN_CH",
    "adds": 4
@@ -6626,11 +6915,11 @@
    ],
    "ranks": [
     3,
-    2
+    6
    ],
    "records": [
-    "34-24-2",
-    "34-22-4"
+    "41-27-2",
+    "38-27-5"
    ]
   },
   {
@@ -6640,12 +6929,12 @@
     "SEOB's ME7O team"
    ],
    "ranks": [
-    13,
-    12
+    14,
+    11
    ],
    "records": [
-    "23-34-3",
-    "25-33-2"
+    "25-42-3",
+    "31-36-3"
    ]
   },
   {
@@ -6656,11 +6945,11 @@
    ],
    "ranks": [
     16,
-    10
+    9
    ],
    "records": [
-    "15-44-1",
-    "29-29-2"
+    "18-51-1",
+    "35-33-2"
    ]
   },
   {
@@ -6670,12 +6959,12 @@
     "TEAM G-JAY"
    ],
    "ranks": [
-    4,
-    7
+    5,
+    4
    ],
    "records": [
-    "33-25-2",
-    "33-26-1"
+    "40-28-2",
+    "41-28-1"
    ]
   },
   {
@@ -6685,12 +6974,12 @@
     "Hanseong's Team"
    ],
    "ranks": [
-    11,
-    5
+    12,
+    7
    ],
    "records": [
-    "28-29-3",
-    "33-26-1"
+    "31-36-3",
+    "38-30-2"
    ]
   },
   {
@@ -6700,12 +6989,12 @@
     "ALTMAN_CH"
    ],
    "ranks": [
-    14,
+    13,
     15
    ],
    "records": [
-    "23-35-2",
-    "21-37-2"
+    "28-40-2",
+    "22-46-2"
    ]
   },
   {
@@ -6719,8 +7008,8 @@
     1
    ],
    "records": [
-    "32-28-0",
-    "40-19-1"
+    "37-33-0",
+    "44-25-1"
    ]
   },
   {
@@ -6730,12 +7019,12 @@
     "Jaehun's Matchless Team"
    ],
    "ranks": [
-    9,
-    6
+    10,
+    2
    ],
    "records": [
-    "29-28-3",
-    "33-26-1"
+    "32-34-4",
+    "42-27-1"
    ]
   }
  ]
