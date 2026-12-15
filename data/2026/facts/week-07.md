@@ -6,6 +6,7 @@
 
 ## 데이터 점검
 아래 항목이 해결되기 전에는 관련 숫자를 기사에 쓰지 않는다.
+- [total_mismatch] team=Cho, category=AST, official=146, computed=145
 - [total_mismatch] team=TEAM G-JAY, category=FG%, official=237/530, computed=246/554
 - [total_mismatch] team=TEAM G-JAY, category=FT%, official=111/142, computed=115/149
 - [total_mismatch] team=TEAM G-JAY, category=3PTM, official=79, computed=85
@@ -13,6 +14,7 @@
 - [total_mismatch] team=TEAM G-JAY, category=REB, official=240, computed=251
 - [total_mismatch] team=TEAM G-JAY, category=AST, official=162, computed=170
 - [total_mismatch] team=TEAM G-JAY, category=TO, official=79, computed=81
+- [total_mismatch] team=Hanseong's Team, category=AST, official=193, computed=194
 - [total_mismatch] team=Team Jaewon, category=FG%, official=293/610, computed=296/619
 - [total_mismatch] team=Team Jaewon, category=FT%, official=137/160, computed=137/162
 - [total_mismatch] team=Team Jaewon, category=3PTM, official=95, computed=96
@@ -20,11 +22,13 @@
 - [total_mismatch] team=Team Jaewon, category=REB, official=219, computed=224
 - [total_mismatch] team=Team Jaewon, category=AST, official=252, computed=255
 - [total_mismatch] team=Team Jaewon, category=TO, official=108, computed=109
-- [total_mismatch] team=Kharami, category=FG%, official=265/547, computed=270/560
+- [total_mismatch] team=CHAN, category=FG%, official=240/479, computed=240/478
+- [total_mismatch] team=CHAN, category=REB, official=275, computed=274
+- [total_mismatch] team=Kharami, category=FG%, official=265/548, computed=270/560
 - [total_mismatch] team=Kharami, category=FT%, official=128/180, computed=133/185
 - [total_mismatch] team=Kharami, category=3PTM, official=79, computed=83
 - [total_mismatch] team=Kharami, category=PTS, official=737, computed=756
-- [total_mismatch] team=Kharami, category=REB, official=276, computed=280
+- [total_mismatch] team=Kharami, category=REB, official=277, computed=280
 - [total_mismatch] team=Kharami, category=AST, official=221, computed=223
 - [total_mismatch] team=Kharami, category=ST, official=46, computed=47
 - [total_mismatch] team=ALTMAN_CH, category=FG%, official=237/553, computed=240/566
@@ -46,7 +50,7 @@
 | 3PTM | 112 | 65 | Cho |
 | PTS | 708 | 659 | Cho |
 | REB | 224 | 248 | Baesen |
-| AST | 145 | 150 | Baesen |
+| AST | 146 | 150 | Baesen |
 | ST | 40 | 44 | Baesen |
 | BLK | 24 | 27 | Baesen |
 | TO | 90 | 77 | Baesen |
@@ -74,7 +78,7 @@
 | 3PTM | 84 | 71 | Team Scott |
 | PTS | 716 | 731 | Hanseong's Team |
 | REB | 241 | 228 | Team Scott |
-| AST | 144 | 194 | Hanseong's Team |
+| AST | 144 | 193 | Hanseong's Team |
 | ST | 42 | 44 | Hanseong's Team |
 | BLK | 23 | 31 | Hanseong's Team |
 | TO | 99 | 104 | Team Scott |
@@ -111,11 +115,11 @@
 ### M6 CHAN 5-5-0 Kharami — 무승부 또는 미정
 | 카테고리 | CHAN | Kharami | 승 |
 |---|---|---|---|
-| FG% | .502 (240/478) | .484 (265/547) | CHAN |
+| FG% | .501 (240/479) | .484 (265/548) | CHAN |
 | FT% | .816 (93/114) | .711 (128/180) | CHAN |
 | 3PTM | 66 | 79 | Kharami |
 | PTS | 639 | 737 | Kharami |
-| REB | 274 | 276 | Kharami |
+| REB | 275 | 277 | Kharami |
 | AST | 122 | 221 | Kharami |
 | ST | 38 | 46 | Kharami |
 | BLK | 34 | 24 | CHAN |
@@ -543,6 +547,7 @@
 - X28 2026-12-13 19:32 · add/drop · Goga Bitadze (add: FA → Hewon the game); Jordan Poole (drop: Hewon the game → Waivers)
 - X29 2026-12-13 19:46 · add/drop · Tari Eason (add: FA → CHAN); Alex Caruso (drop: CHAN → Waivers)
 - X30 2026-12-13 19:59 · add · Isaiah Stewart (add: FA → TheMan)
+- X31 2026-12-14 09:17 · drop · Grayson Allen (drop: Kharami → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
 - 스냅샷이 있는 날: 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13

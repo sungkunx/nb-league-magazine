@@ -72,6 +72,13 @@
  "checks": [
   {
    "type": "total_mismatch",
+   "team": "Cho",
+   "category": "AST",
+   "official": "146",
+   "computed": "145"
+  },
+  {
+   "type": "total_mismatch",
    "team": "TEAM G-JAY",
    "category": "FG%",
    "official": "237/530",
@@ -118,6 +125,13 @@
    "category": "TO",
    "official": "79",
    "computed": "81"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "Hanseong's Team",
+   "category": "AST",
+   "official": "193",
+   "computed": "194"
   },
   {
    "type": "total_mismatch",
@@ -170,9 +184,23 @@
   },
   {
    "type": "total_mismatch",
+   "team": "CHAN",
+   "category": "FG%",
+   "official": "240/479",
+   "computed": "240/478"
+  },
+  {
+   "type": "total_mismatch",
+   "team": "CHAN",
+   "category": "REB",
+   "official": "275",
+   "computed": "274"
+  },
+  {
+   "type": "total_mismatch",
    "team": "Kharami",
    "category": "FG%",
-   "official": "265/547",
+   "official": "265/548",
    "computed": "270/560"
   },
   {
@@ -200,7 +228,7 @@
    "type": "total_mismatch",
    "team": "Kharami",
    "category": "REB",
-   "official": "276",
+   "official": "277",
    "computed": "280"
   },
   {
@@ -339,7 +367,7 @@
     {
      "name": "AST",
      "values": [
-      "145",
+      "146",
       "150"
      ],
      "winner": "Baesen"
@@ -546,7 +574,7 @@
      "name": "AST",
      "values": [
       "144",
-      "194"
+      "193"
      ],
      "winner": "Hanseong's Team"
     },
@@ -806,12 +834,12 @@
     {
      "name": "FG%",
      "values": [
-      ".502",
+      ".501",
       ".484"
      ],
      "made_attempted": [
-      "240/478",
-      "265/547"
+      "240/479",
+      "265/548"
      ],
      "winner": "CHAN"
     },
@@ -846,8 +874,8 @@
     {
      "name": "REB",
      "values": [
-      "274",
-      "276"
+      "275",
+      "277"
      ],
      "winner": "Kharami"
     },
@@ -6422,6 +6450,19 @@
      "action": "add",
      "from": "FA",
      "to": "TheMan"
+    }
+   ]
+  },
+  {
+   "id": "X31",
+   "time_kst": "2026-12-14 09:17",
+   "type": "drop",
+   "moves": [
+    {
+     "player": "Grayson Allen",
+     "action": "drop",
+     "from": "Kharami",
+     "to": "Waivers"
     }
    ]
   }
