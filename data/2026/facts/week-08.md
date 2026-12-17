@@ -425,7 +425,7 @@
 | Michael Porter Jr. | BKN | 2 | 0.12 | 10/24 | 0.417 | 2/3 | 0.667 | 6 | 28 | 7 | 2 | 1 | 2 | 2 | 0 |
 | Jaxson Hayes | UTA | 1 | 0.1 | 6/8 | 0.75 | 4/4 | 1.0 | 0 | 16 | 3 | 2 | 1 | 3 | 1 | 0 |
 | Cameron Johnson | DEN | 1 | -1.87 | 3/5 | 0.6 | 2/2 | 1.0 | 1 | 9 | 3 | 2 | 2 | 0 | 0 | 0 |
-| Derrick Jones Jr. | LAC | 1 | -3.6 | 3/5 | 0.6 | 2/2 | 1.0 | 0 | 8 | 3 | 0 | 0 | 1 | 0 | 0 |
+| Derrick Jones Jr. | DEN | 1 | -3.6 | 3/5 | 0.6 | 2/2 | 1.0 | 0 | 8 | 3 | 0 | 0 | 1 | 0 | 0 |
 | Scoot Henderson | POR | 1 | -4.43 | 3/11 | 0.273 | 3/4 | 0.75 | 2 | 11 | 4 | 2 | 2 | 0 | 3 | 0 |
 | Ajay Mitchell | OKC | 1 | -4.46 | 7/13 | 0.538 | 1/2 | 0.5 | 1 | 16 | 3 | 5 | 0 | 0 | 3 | 0 |
 
@@ -444,7 +444,7 @@
 - X12 2026-12-17 00:18 · add/drop · DeMar DeRozan (add: FA → Team Scott); De'Andre Hunter (drop: Team Scott → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
-- 스냅샷이 있는 날: 2026-12-14, 2026-12-15, 2026-12-16
+- 스냅샷이 있는 날: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17
 - C1 2026-12-14 · Kharami · Giannis Antetokounmpo: BN → Util (선발로 올림, 그날 기록 3PTM 0, AST 10, BLK 1, DD 1, FGM/A 11/16, FTM/A 6/12, PTS 28, REB 13, ST 1, TO 4)
 - C2 2026-12-14 · Kharami · Jeremiah Fears: Util → BN (벤치로 내림, 그날 기록 3PTM 2, AST 5, BLK 1, DD 0, FGM/A 5/9, FTM/A 2/2, PTS 14, REB 1, ST 0, TO 4)
 - C3 2026-12-14 · Kharami · Josh Giddey: BN → Util (선발로 올림, 그날 기록 3PTM 2, AST 7, BLK 0, DD 0, FGM/A 5/11, FTM/A 2/2, PTS 14, REB 8, ST 1, TO 3)
