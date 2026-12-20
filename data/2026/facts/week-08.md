@@ -476,7 +476,7 @@
 - X25 2026-12-20 00:12 · add/drop · Sam Merrill (add: FA → hyun's Team); Jake LaRavia (drop: hyun's Team → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
-- 스냅샷이 있는 날: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19
+- 스냅샷이 있는 날: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20
 - C1 2026-12-14 · Kharami · Giannis Antetokounmpo: BN → Util (선발로 올림, 그날 기록 3PTM 0, AST 10, BLK 1, DD 1, FGM/A 11/16, FTM/A 6/12, PTS 28, REB 13, ST 1, TO 4)
 - C2 2026-12-14 · Kharami · Jeremiah Fears: Util → BN (벤치로 내림, 그날 기록 3PTM 2, AST 5, BLK 1, DD 0, FGM/A 5/9, FTM/A 2/2, PTS 14, REB 1, ST 0, TO 4)
 - C3 2026-12-14 · Kharami · Josh Giddey: BN → Util (선발로 올림, 그날 기록 3PTM 2, AST 7, BLK 0, DD 0, FGM/A 5/11, FTM/A 2/2, PTS 14, REB 8, ST 1, TO 3)
