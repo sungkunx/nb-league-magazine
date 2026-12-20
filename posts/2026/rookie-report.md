@@ -3,7 +3,6 @@ title: 🎓 2026 공채 신입사원 중간 평가: 일은 벌써 팀장급, 결
 date: 2026-12-20T18:20+09:00
 kind: feature
 week: 8
-status: review
 summary: 개막 두 달, 우리 리그 로스터에 있는 NBA 신인 열 명의 성적표입니다. 97번 픽 Acuff는 경기당 24.7점, NBA 1순위 Dybantsa는 뒤늦게 시동. 신인 열 명의 야투율은 .434였어요.
 ---
 
