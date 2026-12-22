@@ -371,7 +371,7 @@
 - X4 2026-12-22 00:51 · add/drop · Kenrich Williams (add: FA → Team Scott); T.J. McConnell (drop: Team Scott → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
-- 스냅샷이 있는 날: 2026-12-21
+- 스냅샷이 있는 날: 2026-12-21, 2026-12-22
 
 ## 스토리 훅
 - H1 업셋: TheMan(직전 14위)가 Jaehun's Matchless Team(직전 1위)에게 6-4-0 승
