@@ -389,11 +389,11 @@
     {
      "name": "FG%",
      "values": [
-      ".442",
+      ".441",
       ".461"
      ],
      "made_attempted": [
-      "198/448",
+      "198/449",
       "215/466"
      ],
      "winner": "TEAM G-JAY"
@@ -801,11 +801,11 @@
     {
      "name": "FG%",
      "values": [
-      ".444",
+      ".443",
       ".474"
      ],
      "made_attempted": [
-      "201/453",
+      "201/454",
       "235/496"
      ],
      "winner": "Jaehun's Matchless Team"
@@ -841,7 +841,7 @@
     {
      "name": "REB",
      "values": [
-      "207",
+      "208",
       "198"
      ],
      "winner": "IN's WooSSa Team"
@@ -1194,7 +1194,7 @@
       "TO": 6,
       "DD": 2
      },
-     "score": 2.8
+     "score": 2.79
     },
     {
      "name": "Brayden Burries",
@@ -1254,7 +1254,7 @@
       "TO": 8,
       "DD": 0
      },
-     "score": 1.39
+     "score": 1.4
     },
     {
      "name": "VJ Edgecombe",
@@ -1329,7 +1329,7 @@
       "TO": 7,
       "DD": 2
      },
-     "score": 8.59
+     "score": 8.58
     },
     {
      "name": "Paul George",
@@ -1449,7 +1449,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": -2.51
+     "score": -2.5
     },
     {
      "name": "Jakob Poeltl",
@@ -1489,7 +1489,7 @@
       "TO": 11,
       "DD": 0
      },
-     "score": -3.5
+     "score": -3.49
     },
     {
      "name": "DeMar DeRozan",
@@ -1549,7 +1549,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -6.29
+     "score": -6.28
     },
     {
      "name": "De'Andre Hunter",
@@ -1782,7 +1782,7 @@
       "TO": 8,
       "DD": 1
      },
-     "score": -1.62
+     "score": -1.61
     },
     {
      "name": "Aaron Nesmith",
@@ -1822,7 +1822,7 @@
       "TO": 12,
       "DD": 2
      },
-     "score": -1.96
+     "score": -1.95
     },
     {
      "name": "Isaiah Joe",
@@ -1842,7 +1842,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": -2.17
+     "score": -2.16
     },
     {
      "name": "Baylor Scheierman",
@@ -1937,7 +1937,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": 5.93
+     "score": 5.94
     },
     {
      "name": "Desmond Bane",
@@ -1977,7 +1977,7 @@
       "TO": 4,
       "DD": 0
      },
-     "score": 2.46
+     "score": 2.47
     },
     {
      "name": "Zach Edey",
@@ -2017,7 +2017,7 @@
       "TO": 9,
       "DD": 0
      },
-     "score": 0.39
+     "score": 0.4
     },
     {
      "name": "Isaiah Hartenstein",
@@ -2370,7 +2370,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -5.19
+     "score": -5.18
     }
    ],
    "benched": [
@@ -2458,9 +2458,9 @@
    "team_id": 5,
    "manager": null,
    "adds": {
-    "week": 4,
+    "week": 5,
     "week_limit": 4,
-    "season": 29,
+    "season": 30,
     "season_limit": 100
    },
    "players": [
@@ -2502,7 +2502,7 @@
       "TO": 3,
       "DD": 1
      },
-     "score": 2.79
+     "score": 2.78
     },
     {
      "name": "Day'Ron Sharpe",
@@ -2817,7 +2817,7 @@
       "TO": 16,
       "DD": 2
      },
-     "score": 2.41
+     "score": 2.42
     },
     {
      "name": "Davion Mitchell",
@@ -2837,15 +2837,15 @@
       "TO": 9,
       "DD": 2
      },
-     "score": 1.8
+     "score": 1.81
     },
     {
      "name": "Keyonte George",
      "nba_team": "UTA",
      "games": 4,
      "line": {
-      "FGM/A": "26/60",
-      "FG%": 0.433,
+      "FGM/A": "26/61",
+      "FG%": 0.426,
       "FTM/A": "11/14",
       "FT%": 0.786,
       "3PTM": 9,
@@ -2857,7 +2857,7 @@
       "TO": 16,
       "DD": 1
      },
-     "score": 0.46
+     "score": 0.31
     },
     {
      "name": "Nikola Jokić",
@@ -2937,7 +2937,7 @@
       "TO": 7,
       "DD": 2
      },
-     "score": -0.6
+     "score": -0.59
     },
     {
      "name": "Mikal Bridges",
@@ -2957,7 +2957,7 @@
       "TO": 5,
       "DD": 0
      },
-     "score": -0.63
+     "score": -0.62
     },
     {
      "name": "Charles Bassey",
@@ -3112,7 +3112,7 @@
       "TO": 10,
       "DD": 0
      },
-     "score": 5.09
+     "score": 5.1
     },
     {
      "name": "Ja Morant",
@@ -3192,7 +3192,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": 0.44
+     "score": 0.43
     },
     {
      "name": "Evan Mobley",
@@ -3232,7 +3232,7 @@
       "TO": 10,
       "DD": 0
      },
-     "score": -1.52
+     "score": -1.51
     },
     {
      "name": "Tristan da Silva",
@@ -3292,7 +3292,7 @@
       "TO": 3,
       "DD": 0
      },
-     "score": -4.25
+     "score": -4.26
     }
    ],
    "benched": []
@@ -3347,7 +3347,7 @@
       "TO": 6,
       "DD": 0
      },
-     "score": 3.44
+     "score": 3.45
     },
     {
      "name": "Quentin Grimes",
@@ -3702,7 +3702,7 @@
       "TO": 12,
       "DD": 0
      },
-     "score": 1.73
+     "score": 1.72
     },
     {
      "name": "Coby White",
@@ -3917,7 +3917,7 @@
       "TO": 4,
       "DD": 2
      },
-     "score": 1.69
+     "score": 1.68
     },
     {
      "name": "Amen Thompson",
@@ -4152,7 +4152,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -0.77
+     "score": -0.78
     },
     {
      "name": "Peyton Watson",
@@ -4212,7 +4212,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -4.51
+     "score": -4.5
     },
     {
      "name": "Aaron Wiggins",
@@ -4467,7 +4467,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -2.44
+     "score": -2.43
     },
     {
      "name": "Miles Bridges",
@@ -4597,9 +4597,9 @@
    "team_id": 13,
    "manager": null,
    "adds": {
-    "week": 3,
+    "week": 4,
     "week_limit": 4,
-    "season": 18,
+    "season": 19,
     "season_limit": 100
    },
    "players": [
@@ -4963,20 +4963,20 @@
      "nba_team": "UTA",
      "games": 4,
      "line": {
-      "FGM/A": "21/54",
-      "FG%": 0.389,
+      "FGM/A": "21/55",
+      "FG%": 0.382,
       "FTM/A": "8/12",
       "FT%": 0.667,
       "3PTM": 13,
       "PTS": 63,
-      "REB": 24,
+      "REB": 25,
       "AST": 7,
       "ST": 3,
       "BLK": 3,
       "TO": 6,
       "DD": 0
      },
-     "score": 0.38
+     "score": 0.32
     },
     {
      "name": "Norman Powell",
@@ -4996,7 +4996,7 @@
       "TO": 9,
       "DD": 0
      },
-     "score": 0.18
+     "score": 0.19
     },
     {
      "name": "Fred VanVleet",
@@ -5016,7 +5016,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -0.49
+     "score": -0.48
     },
     {
      "name": "Yaxel Lendeborg",
@@ -5056,7 +5056,7 @@
       "TO": 2,
       "DD": 0
      },
-     "score": -3.38
+     "score": -3.37
     },
     {
      "name": "Jrue Holiday",
@@ -5096,7 +5096,7 @@
       "TO": 7,
       "DD": 0
      },
-     "score": -6.83
+     "score": -6.82
     }
    ],
    "benched": [
@@ -5250,7 +5250,7 @@
       "TO": 4,
       "DD": 1
      },
-     "score": 3.15
+     "score": 3.16
     },
     {
      "name": "Brandon Miller",
@@ -5270,7 +5270,7 @@
       "TO": 4,
       "DD": 1
      },
-     "score": 2.77
+     "score": 2.78
     },
     {
      "name": "Cameron Johnson",
@@ -5290,7 +5290,7 @@
       "TO": 0,
       "DD": 0
      },
-     "score": -0.26
+     "score": -0.25
     },
     {
      "name": "Jaxson Hayes",
@@ -5410,7 +5410,7 @@
       "TO": 1,
       "DD": 0
      },
-     "score": -7.4
+     "score": -7.39
     }
    ],
    "benched": []
@@ -5548,7 +5548,7 @@
     "TO": 7,
     "DD": 0
    },
-   "score": -6.83,
+   "score": -6.82,
    "team": "IN's WooSSa Team"
   },
   {
@@ -6196,6 +6196,38 @@
      "action": "drop",
      "from": "Kharami",
      "to": "Waivers"
+    }
+   ]
+  },
+  {
+   "id": "X31",
+   "time_kst": "2026-12-21 04:02",
+   "type": "add/drop",
+   "moves": [
+    {
+     "player": "Jalen Smith",
+     "action": "add",
+     "from": "Waivers",
+     "to": "hyun's Team"
+    },
+    {
+     "player": "Sam Merrill",
+     "action": "drop",
+     "from": "hyun's Team",
+     "to": "Waivers"
+    }
+   ]
+  },
+  {
+   "id": "X32",
+   "time_kst": "2026-12-21 05:26",
+   "type": "add",
+   "moves": [
+    {
+     "player": "Kevin Huerter",
+     "action": "add",
+     "from": "FA",
+     "to": "Hewon the game"
     }
    ]
   }
@@ -6883,10 +6915,16 @@
    "id": "H11",
    "type": "adds_limit",
    "team": "Hewon the game",
-   "adds": 4
+   "adds": 5
   },
   {
    "id": "H12",
+   "type": "adds_limit",
+   "team": "hyun's Team",
+   "adds": 4
+  },
+  {
+   "id": "H13",
    "type": "adds_limit",
    "team": "Jaehun's Matchless Team",
    "adds": 4

@@ -67,17 +67,17 @@ P|IL|6562|Jalen Johnson|OVideo ForecastPlayer Note ATL - SF,PF|-
 S|34/68|7/9|9|84|41|24|3|3|5|0
 T|6|Team Jaewon|Wed, Dec 16
 P|PG|6016|Trae Young|New Player Note WAS - PG|5/12|7/9|0|17|2|12|1|0|6|1
-P|SG|10100|Keyonte George|New Player Note UTA - PG,SG|5/12|3/3|4|17|2|2|0|0|5|0
-P|SF|5754|Alex Caruso|QNew Player Note OKC - SG,SF|2/5|0/0|0|4|3|1|1|0|0|0
-P|PF|6021|Mikal Bridges|Player Note NYK - SF,PF|2/13|0/0|1|5|1|3|1|0|2|0
-P|C|6581|Neemias Queta|New Player Note BOS - C|6/12|6/8|0|18|11|6|2|4|1|1
+P|SG|10100|Keyonte George|New Player Note UTA - PG,SG|5/13|3/3|4|17|2|2|0|0|5|0
+P|SF|5754|Alex Caruso|ONew Player Note OKC - SG,SF|2/5|0/0|0|4|3|1|1|0|0|0
+P|PF|6021|Mikal Bridges|New Player Note NYK - SF,PF|2/13|0/0|1|5|1|3|1|0|2|0
+P|C|6581|Neemias Queta|QPlayer Note BOS - C|6/12|6/8|0|18|11|6|2|4|1|1
 P|Util|6551|Davion Mitchell|New Player Note MIA - PG|7/14|1/1|1|16|6|10|1|1|3|1
 P|Util|10582|Darius Acuff Jr.|New Player Note SAC - PG|5/20|0/0|0|10|3|7|1|1|3|0
 P|Util|6595|Charles Bassey|New Player Note GSW - C|2/7|0/0|0|4|6|2|0|0|0|0
-P|BN|10316|Daniss Jenkins|Player Note DET - PG,SG|5/13|2/2|2|14|5|5|0|1|2|0
-P|BN|5352|Nikola Jokić|Player Note DEN - C|-
-P|IL|4896|Kawhi Leonard|OVideo ForecastPlayer Note TOR - SG,SF,PF|-
-S|34/95|17/21|6|91|34|43|7|6|20|3
+P|BN|10316|Daniss Jenkins|New Player Note DET - PG,SG|5/13|2/2|2|14|5|5|0|1|2|0
+P|BN|5352|Nikola Jokić|New Player Note DEN - C|-
+P|IL|4896|Kawhi Leonard|OVideo ForecastPlayer Note TOR - SG,SF,PF|0/0|0/0|0|0|0|0|0|0|0|0
+S|34/96|17/21|6|91|34|43|7|6|20|3
 T|7|TEAM G-JAY|Wed, Dec 16
 P|PG|10290|Stephon Castle|New Player Note SAS - PG,SG,SF|8/13|5/6|0|21|2|8|1|1|2|0
 P|SG|5826|Donovan Mitchell|New Player Note CLE - PG,SG|6/15|3/4|3|18|3|7|1|0|1|0
@@ -170,18 +170,18 @@ P|BN|6711|Christian Braun|New Player Note DEN - SG,SF,PF|-
 P|IL|10450|Kon Knueppel|OPlayer Note CHA - SG,SF|-
 S|29/70|19/24|9|86|29|18|4|1|16|1
 T|14|IN's WooSSa Team|Wed, Dec 16
-P|PG|6175|Tyler Herro|Player Note MIL - PG,SG|5/18|2/3|3|15|2|1|0|1|3|0
-P|SG|5506|Norman Powell|Video ForecastPlayer Note CHI - SG,SF|5/12|2/2|2|14|2|2|0|1|0|0
-P|SF|10468|Cooper Flagg|New Player Note DAL - SG,SF,PF|8/16|18/20|1|35|7|13|4|1|3|1
+P|PG|6175|Tyler Herro|ONew Player Note MIL - PG,SG|5/18|2/3|3|15|2|1|0|1|3|0
+P|SG|5506|Norman Powell|New Player Note CHI - SG,SF|5/12|2/2|2|14|2|2|0|1|0|0
+P|SF|10468|Cooper Flagg|Video ForecastPlayer Note DAL - SG,SF,PF|8/16|18/20|1|35|7|13|4|1|3|1
 P|PF|10096|Ausar Thompson|New Player Note DET - SG,SF,PF|5/8|2/4|0|12|11|5|2|0|2|1
-P|C|10294|Alex Sarr|New Player Note WAS - C|2/9|1/1|0|5|8|1|0|1|1|0
+P|C|10294|Alex Sarr|Player Note WAS - C|2/9|1/1|0|5|8|1|0|1|1|0
 P|Util|10579|Aday Mara|New Player Note OKC - C|10/13|1/2|0|21|8|2|2|5|2|0
 P|Util|10571|Yaxel Lendeborg|New Player Note GSW - SF,PF|6/16|2/4|1|15|5|4|0|0|5|0
-P|Util|5769|Lauri Markkanen|Player Note UTA - SF,PF|3/12|2/5|3|11|6|2|0|0|2|0
-P|BN|5727|Fred VanVleet|Player Note HOU - PG|4/8|0/0|3|11|3|5|2|1|0|0
-P|BN|10456|Danny Wolf|Video ForecastPlayer Note BKN - PF,C|4/6|0/0|2|10|4|2|0|0|3|0
-P|IL|4622|Jrue Holiday|ONew Player Note POR - PG,SG|-
-S|44/104|30/41|10|128|49|30|8|9|18|2
+P|Util|5769|Lauri Markkanen|New Player Note UTA - SF,PF|3/13|2/5|3|11|7|2|0|0|2|0
+P|BN|5727|Fred VanVleet|New Player Note HOU - PG|4/8|0/0|3|11|3|5|2|1|0|0
+P|BN|10456|Danny Wolf|Player Note BKN - PF,C|4/6|0/0|2|10|4|2|0|0|3|0
+P|IL|4622|Jrue Holiday|New Player Note POR - PG,SG|-
+S|44/105|30/41|10|128|50|30|8|9|18|2
 T|15|Jaehun's Matchless Team|Wed, Dec 16
 P|PG|6606|Austin Reaves|New Player Note LAL - PG,SG,SF|11/22|8/8|5|35|10|4|0|0|2|1
 P|SG|10304|Ajay Mitchell|Player Note OKC - PG,SG,SF|7/13|1/2|1|16|3|5|0|0|3|0
@@ -208,4 +208,4 @@ P|BN|6413|Tyrese Maxey|Player Note PHI - PG|-
 P|BN|6597|Aaron Wiggins|Player Note ATL - SG,SF|-
 P|IL|6692|Chet Holmgren|ONo new player Notes OKC - PF,C|-
 S|23/58|9/9|12|67|21|15|2|4|8|0
-#crc=9c4f7db4 lines=210
+#crc=ac81acfc lines=210
