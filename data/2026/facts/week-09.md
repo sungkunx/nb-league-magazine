@@ -468,7 +468,7 @@
 - X9 2026-12-24 01:26 · add/drop · Klay Thompson (add: FA → TheMan); Ousmane Dieng (drop: TheMan → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
-- 스냅샷이 있는 날: 2026-12-21, 2026-12-22, 2026-12-23
+- 스냅샷이 있는 날: 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24
 - C1 2026-12-23 · CHAN · Khaman Maluach: Util → BN (벤치로 내림, 그날 기록 3PTM 0, AST 0, BLK 3, DD 0, FGM/A 1/2, FTM/A 2/2, PTS 4, REB 4, ST 0, TO 0)
 - C2 2026-12-23 · CHAN · Toumani Camara: BN → Util (선발로 올림, 그날 기록 3PTM 6, AST 2, BLK 1, DD 0, FGM/A 9/18, FTM/A 1/2, PTS 25, REB 7, ST 2, TO 2)
 - C3 2026-12-23 · Kharami · Jeremiah Fears: Util → BN (벤치로 내림, 그날 기록 3PTM 2, AST 6, BLK 0, DD 0, FGM/A 9/13, FTM/A 4/4, PTS 24, REB 5, ST 1, TO 1)
