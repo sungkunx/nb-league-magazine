@@ -1,0 +1,18 @@
+#nbl-standings v1 base=/nba/80126
+R|1|15|Jaehun's Matchless Team|50-29-1|.631|26
+R|2|1|Baesen|48-30-2|.613|9
+R|3|7|TEAM G-JAY|48-31-1|.606|7
+R|4|13|hyun's Team|47-32-1|.594|21
+R|5|9|Hanseong's Team|44-33-3|.569|20
+R|6|11|Kharami|44-36-0|.550|23
+R|7|6|Team Jaewon|43-35-2|.550|12
+R|8|3|Team Scott|41-34-5|.544|26
+R|9|5|Hewon the game|39-38-3|.506|31
+R|10|12|SEOB's ME7O team|37-40-3|.481|7
+R|11|10|CHAN|36-42-2|.463|28
+R|12|8|YoungHun`s Team Bravo|34-42-4|.450|14
+R|13|14|IN's WooSSa Team|34-42-4|.450|17
+R|14|2|TheMan|29-48-3|.381|23
+R|15|16|ALTMAN_CH|24-54-2|.313|31
+R|16|4|Cho|23-55-2|.300|9
+#crc=b544bec1 lines=17

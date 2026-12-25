@@ -5,7 +5,7 @@
   "week": 9,
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "through": "2026-12-23",
+  "through": "2026-12-24",
   "complete": false,
   "is_playoffs": false,
   "standings_through_week": 8,
@@ -1791,9 +1791,9 @@
    "team_id": 15,
    "manager": null,
    "adds": {
-    "week": 1,
+    "week": 2,
     "week_limit": 4,
-    "season": 25,
+    "season": 26,
     "season_limit": 100
    },
    "players": [
@@ -5443,6 +5443,25 @@
      "player": "Ousmane Dieng",
      "action": "drop",
      "from": "TheMan",
+     "to": "Waivers"
+    }
+   ]
+  },
+  {
+   "id": "X10",
+   "time_kst": "2026-12-24 11:37",
+   "type": "add/drop",
+   "moves": [
+    {
+     "player": "Pelle Larsson",
+     "action": "add",
+     "from": "FA",
+     "to": "Jaehun's Matchless Team"
+    },
+    {
+     "player": "De'Andre Hunter",
+     "action": "drop",
+     "from": "Jaehun's Matchless Team",
      "to": "Waivers"
     }
    ]

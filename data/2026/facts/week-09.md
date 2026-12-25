@@ -1,7 +1,7 @@
 # NB League 2026 2026-27 · Week 9 팩트시트
 
 - 기간: 2026-12-21 ~ 2026-12-27 (미국 태평양 시간 기준)
-- 데이터: 2026-12-23까지 · 진행 중
+- 데이터: 2026-12-24까지 · 진행 중
 - 순위 기준: Week 8까지 (무승부는 0.5승)
 
 ## 데이터 점검
@@ -210,7 +210,7 @@
 | Jalen Brunson | NYK | 1 | 9/20 | 0.45 | 9/9 | 1.0 | 2 | 29 | 2 | 7 | 1 | 0 | 5 | 0 |
 | Ousmane Dieng | MIL | 1 | 0/3 | 0.0 | 0/0 |  | 0 | 0 | 1 | 4 | 0 | 0 | 1 | 0 |
 
-### T4 Jaehun's Matchless Team — 영입 주 1/4, 시즌 25/100
+### T4 Jaehun's Matchless Team — 영입 주 2/4, 시즌 26/100
 | 선수 | NBA | G | 점수 | FGM/A | FG% | FTM/A | FT% | 3PTM | PTS | REB | AST | ST | BLK | TO | DD |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Brandon Miller | CHA | 2 | 2.58 | 19/33 | 0.576 | 5/6 | 0.833 | 6 | 49 | 8 | 6 | 2 | 0 | 5 | 0 |
@@ -466,6 +466,7 @@
 - X7 2026-12-22 20:34 · add/drop · Ryan Kalkbrenner (add: FA → Hewon the game); Keaton Wagler (drop: Hewon the game → Waivers)
 - X8 2026-12-24 00:27 · add/drop · Kris Dunn (add: FA → hyun's Team); Christian Braun (drop: hyun's Team → Waivers)
 - X9 2026-12-24 01:26 · add/drop · Klay Thompson (add: FA → TheMan); Ousmane Dieng (drop: TheMan → Waivers)
+- X10 2026-12-24 11:37 · add/drop · Pelle Larsson (add: FA → Jaehun's Matchless Team); De'Andre Hunter (drop: Jaehun's Matchless Team → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
 - 스냅샷이 있는 날: 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24
