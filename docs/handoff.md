@@ -3,7 +3,7 @@
 새 대화는 CLAUDE.md 다음에 이 문서를 읽는다. 대화에서 정한 것 중 다른 문서에 없는 것을 여기 모은다.
 글을 내거나 운영 방식이 바뀌면 이 문서의 "현재 상태"와 해당 항목을 같이 고친다.
 
-## 현재 상태 (2026-12-27 기준)
+## 현재 상태 (2026-12-28 기준)
 
 - 2주차 끝 (미국 10/26 월 ~ 11/1 일). Week 2 결과 발행(`posts/2026/w02-end.md`, 11/2). Week 2 D-2 점검은 쓰지 않고 지나갔다. 만평 발행(`w02-cartoon.md`, 11/2, 운영자가 보낸 순서: Wembanyama, Cho, Team Scott).
 - 특집 발행: 부상 러시 특집(`injury-wave.md`, Week 2, 10/28). 부상 상태는 NBA 공식 부상 리포트 PDF(ak-static.cms.nba.com/referee/injury/Injury-Report_YYYY-MM-DD_HH_MMPM.pdf)와 ESPN 부상 페이지가 가장 빠르고 정확했다.
@@ -50,7 +50,10 @@
   - Week 9 이주의 예측(`w09-start.md`): **늦은 점을 글머리에서 사과**했다("편집장 개인 사정", 운영자 요청. 8주차의 "티내진 말고"와 반대). 크리스마스 선물 비유(월 10·화 3·수 15·목 0·금 5·토 8·일 12경기, 4경기 18팀, 3경기 10팀, 2경기 BOS·HOU). 토요일까지의 스코어와 **일요일 출전 가능 인원** 기준. 예상: Baesen 9-1, TheMan 6-4, Hewon 7-3, hyun's 6-4, SEOB's 6-4, Hanseong's 6-4, IN's 7-3, Kharami 7-3. **엿새 치 스코어를 보고 낸 예상이라 누적 성적(41승 23패)에 넣지 않는다고 글에 적었다(Claude 판단, 운영자 확인 필요. 넣으라고 하면 결과 글에서 채점한다).**
   - Week 9 D-1 점검(`w09-mid.md`, `week-mid`): 예상 채점 표 대신 "미리보기 예상과 한 끗 차이 품목" 표. Cho-hyun's FG% 133/274 대 133/273, 스틸·블록·DD 한 개 차 품목들. 일요일 인원은 `web/days/2026-12-26/teams.txt`에 X17·X18(ALTMAN_CH: Dëmin → De'Andre Hunter, Kevin Porter Jr. → Risacher)을 얹어 셌다(IL·O 제외). **X19(hyun's: Kris Dunn → Collin Gillespie, 표기 12/27 03:01)는 일요일 적용 여부를 알 수 없어**(동부 시간이면 마감 직후라 10주차 몫) 12/26 로스터 그대로 6명으로 세고 글에 밝혔다. 트랜잭션 시각과 팀별 주간 영입 횟수는 쓰지 않았다(ALTMAN_CH 4장 소진만 훅대로).
   - 특집 「열여섯 팀 최대 주주 명부」(`dominant-players.md`, `feature`, Week 9): 팀별 도미넌트한 선수 한 명씩. 주주총회·지분 비유. 기록은 `web/days/*/teams.txt`에서 **그 팀 선발 칸에 있던 날만** 합산(10/20~12/26, 컵 결승 12/11 제외, 모든 칸 0인 줄 제외. 주차별 팩트시트 선발 합계와 일치 확인). 지분 = 팀 선발 기록 합계 중 그 선수 몫. 종합 순위 = 한 팀 선발 15경기 이상 132명의 10개 카테고리 **누적** z합 순위(비율 품목은 리그 평균 대비 성공 수, 글에는 z값을 쓰지 않음). 최대 주주 = 12/26 로스터 선수 중 종합 순위가 가장 높은 선수: Wembanyama 1, Jokić 2, Flagg 3, Towns 4, Davis 5, Giannis 6, Jamal Murray 7, Luka 8, SGA 11, Donovan Mitchell 18, Maxey 19, Okongwu 21, Zion 25, Kel'el Ware 31, Harden 34, Curry 38(경기당으로는 7위). 그리는 스크립트는 저장소에 두지 않았다.
-- 다음 정규 글: Week 9 결과(월요일 12/28 오후 수집 뒤), Week 10 이주의 예측.
+- 9주차 끝 (미국 12/21 월 ~ 12/27 일). Week 9 결과 발행(`w09-end.md`, 12/28 밤, 운영자가 "올려주고"라고 해서 검토 없이 바로 발행). 크리스마스 선물 비유를 이어받아 "마지막 선물". 새 1위 Baesen(57-31-2, 9-1, 4연승), Jaehun's Matchless Team 1위 → 2위(Wembanyama가 일요일 IL, 2경기만). 14위 TheMan이 1위를 6-3-1(REB 190-190, ST 31-28). 5-5 두 곳: Cho-hyun's(TO 59-60, DD 6-5), TEAM G-JAY-Hanseong's(FG% .465-.464, 벤치의 Anthony Davis 22점 10리바운드를 선발 PF 칸의 LeBron과 바꿨다면 FG% 169/360·REB 161로 7-3). Hewon 7-2-1(Team Scott은 일요일 넷이 33점), SEOB's 7-3(5연승, 612점, 3PTM 64-62), IN's 8-2(REB 198-196), Kharami 6-4(BLK 14-15). MVP Nikola Jokić(13.99, 후보 다섯 번 끝에 첫 수상) vs Towns(13.58), LVP Ja'Kobe Walter. ALTMAN_CH 7연패, YoungHun`s 5연패, Team Scott 3연패. Cho와 ALTMAN_CH가 28-60-2 동률(Cho 16위). **예상은 참고 채점 6승 2패로만 적고 누적은 41승 23패 그대로 뒀다**(운영자가 12/27 보고의 이 판단에 따로 답하지 않음). 일요일 선수별 기록은 `web/days/2026-12-27/teams.txt`에서 읽었다. X19(hyun's Kris Dunn → Gillespie)는 Dunn이 일요일에 hyun's 선발로 뛰어 10주차 몫이었음이 확인됐다(트랜잭션 시각이 동부 시간이라는 근거가 하나 더).
+- 만평 문안 3장을 대화로 전달함(12/28, 운영자 요청, 선수 이름·캐리커처 사용): ① Jokić 여섯 번째 도전 끝 첫 MVP(48어시스트), ② 벤치의 22점 10리바운드(Anthony Davis, .465 대 .464), ③ 14위가 1위를(TheMan 3점 59개, 리바운드 190-190, IL의 Wembanyama). 그림이 오면 `w09-cartoon.md`로 낸다.
+- 다음 정규 글: Week 10 이주의 예측(10주차는 12/28 월 ~ 1/3 일, `web/weeks/week-10.txt` 머리 확인).
+- 예상 성적 누적(Week 9까지): **41승 23패** (9주차는 참고 채점 6승 2패, 누적 제외).
 - 예상 성적 누적(Week 8까지): **41승 23패**.
 - 예상 성적 누적(Week 6까지): **29승 19패**.
 - 예상 성적 누적(Week 4까지): **18승 14패**.
