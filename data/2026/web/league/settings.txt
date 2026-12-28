@@ -7,7 +7,7 @@ K|Draft Type|Live Standard Draft
 K|Draft Time|Sun Oct 18 10:00am EDT
 K|Cash League Settings|Not a cash league
 K|Max Teams|16
-K|Live Draft Pick Time|1 Minute
+K|Live Draft Pick Time|1 minute
 K|Scoring Type|Head-to-Head - Categories
 K|Max Acquisitions for Entire Season|100
 K|Max Trades for Entire Season|No maximum
@@ -37,4 +37,4 @@ K|Invite Permissions|Commissioner Only
 K|Send unjoined players email reminders|Yes
 K|Roster Positions|PG, SG, SF, PF, C, Util, Util, Util, BN, BN, IL
 K|Players Stat Categories|Field Goal Percentage (FG%), Free Throw Percentage (FT%), 3-point Shots Made (3PTM), Points Scored (PTS), Total Rebounds (REB), Assists (AST), Steals (ST), Blocked Shots (BLK), Turnovers (TO), Double-Doubles (DD)
-#crc=52de1686 lines=39
+#crc=0fd5ce94 lines=39
