@@ -428,7 +428,7 @@
 - X18 2026-12-31 20:38 · add/drop · Max Strus (add: FA → Jaehun's Matchless Team); Jonathan Kuminga (drop: Jaehun's Matchless Team → Waivers)
 
 ## 경기 전 라인업 변경 (전날 밤 스냅샷 대비)
-- 스냅샷이 있는 날: 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31
+- 스냅샷이 있는 날: 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01
 - C1 2026-12-28 · Jaehun's Matchless Team · Pelle Larsson: Util → BN (벤치로 내림, 그날 기록 없음)
 - C2 2026-12-28 · Jaehun's Matchless Team · Tre Jones: BN → Util (선발로 올림, 그날 기록 없음)
 - C3 2026-12-28 · Jaehun's Matchless Team · Victor Wembanyama: IL → C (선발로 올림, 그날 기록 없음)
